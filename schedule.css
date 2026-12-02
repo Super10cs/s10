@@ -1,0 +1,1001 @@
+
+/************************************************************
+ * SUPER10 ZENTRIX
+ * SCHEDULE PAGE CSS
+ * PREMIUM BLUE + TEAL THEME
+ *
+ * - Silver / Cream / Gold Theme Removed
+ * - 5 Approved MS Teams Font Colors Preserved
+ * - Staff Group Colors Preserved
+ * - Duplicate CSS Removed
+ * - All Table Fonts Bold
+ * - Responsive Layout Preserved
+ ************************************************************/
+
+
+/* ==========================================
+   1. CENTRAL COLOR SETTINGS
+   এখানে Color পরিবর্তন করলে পুরো Schedule
+   Page-এর সংশ্লিষ্ট Color পরিবর্তন হবে
+========================================== */
+
+#schedule {
+  --schedule-primary: #123B5D;
+  --schedule-primary-dark: #0B2942;
+  --schedule-primary-light: #E7F1F4;
+
+  --schedule-teal: #176B70;
+  --schedule-teal-dark: #10545A;
+  --schedule-teal-light: #E2F2F0;
+
+  --schedule-page-bg: #F2F7F7;
+  --schedule-card-bg: #FFFFFF;
+  --schedule-table-bg: #FFFFFF;
+
+  --schedule-heading: #123B5D;
+  --schedule-text: #263B4A;
+  --schedule-muted: #71838C;
+
+  --schedule-border: #D5E3E5;
+  --schedule-border-dark: #AFC8CC;
+
+  --schedule-button: #176B70;
+  --schedule-button-hover: #10545A;
+
+  --schedule-success: #218653;
+  --schedule-error: #C74747;
+  --schedule-warning: #B7791F;
+
+  /* Approved Staff / MS Teams Colors */
+  --staff-tl: #2B9B62;
+  --staff-group-b: #CD5937;
+  --staff-senior: #1E53A3;
+  --staff-group-a: #BDCB4C;
+  --staff-gold: #FDC030;
+
+  width: 100%;
+  color: var(--schedule-text);
+  font-family: inherit;
+}
+
+
+/* ==========================================
+   2. GLOBAL SETTINGS
+========================================== */
+
+#schedule,
+#schedule * {
+  box-sizing: border-box;
+}
+
+#schedule table,
+#schedule table th,
+#schedule table td {
+  font-weight: 800 !important;
+}
+
+
+/* ==========================================
+   3. PAGE HEADER
+========================================== */
+
+#schedule .section-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 15px;
+  flex-wrap: wrap;
+  margin-bottom: 22px;
+}
+
+#schedule .section-header h2 {
+  color: var(--schedule-heading);
+  font-size: 25px;
+  font-weight: 800;
+  margin: 0 0 5px;
+  letter-spacing: .5px;
+}
+
+#schedule .section-header p {
+  color: var(--schedule-muted);
+  font-size: 13px;
+  font-weight: 700;
+  margin: 0;
+}
+
+
+/* ==========================================
+   4. DATE PICKER
+========================================== */
+
+#schedule .schedule-date-area {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  background: var(--schedule-card-bg);
+  border: 1px solid var(--schedule-border);
+  padding: 10px 14px;
+  border-radius: 12px;
+  box-shadow: 0 3px 10px rgba(18, 59, 93, .06);
+}
+
+#schedule .schedule-date-area label {
+  color: var(--schedule-primary);
+  font-size: 13px;
+  font-weight: 800;
+  white-space: nowrap;
+}
+
+#schedule .schedule-date-area input {
+  border: 1px solid var(--schedule-border-dark);
+  background: #FFFFFF;
+  color: var(--schedule-primary);
+  border-radius: 8px;
+  padding: 9px 11px;
+  font-size: 13px;
+  font-family: inherit;
+  font-weight: 800;
+  outline: none;
+  cursor: pointer;
+}
+
+#schedule .schedule-date-area input:focus {
+  border-color: var(--schedule-teal);
+  box-shadow: 0 0 0 3px rgba(23, 107, 112, .12);
+}
+
+
+/* ==========================================
+   5. STATUS
+========================================== */
+
+#schedule .schedule-status {
+  font-size: 12px;
+  font-weight: 800;
+  margin: 0 0 15px;
+  padding: 10px 13px;
+  border-radius: 8px;
+  background: var(--schedule-primary-light);
+  color: var(--schedule-primary);
+  border: 1px solid var(--schedule-border);
+}
+
+#schedule .schedule-status.success {
+  background: #E8F6EE;
+  color: var(--schedule-success);
+  border-color: #C5E8D2;
+}
+
+#schedule .schedule-status.error {
+  background: #FFF0ED;
+  color: var(--schedule-error);
+  border-color: #F2D0C9;
+}
+
+#schedule .schedule-status.loading {
+  background: var(--schedule-teal-light);
+  color: var(--schedule-teal-dark);
+  border-color: #C5E4DF;
+}
+
+
+/* ==========================================
+   6. SIX SCHEDULE TABS
+========================================== */
+
+#schedule .schedule-tabs {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 11px;
+  margin-bottom: 20px;
+}
+
+#schedule .schedule-tab {
+  min-height: 54px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 9px;
+  padding: 11px 13px;
+
+  border: 1px solid var(--schedule-border);
+  border-radius: 11px;
+
+  background: #FFFFFF;
+  color: var(--schedule-primary);
+
+  font-family: inherit;
+  font-size: 13px;
+  font-weight: 800;
+
+  cursor: pointer;
+  transition: all .2s ease;
+
+  box-shadow: 0 2px 7px rgba(18, 59, 93, .05);
+}
+
+#schedule .schedule-tab:hover {
+  border-color: var(--schedule-teal);
+  background: var(--schedule-teal-light);
+  color: var(--schedule-teal-dark);
+  transform: translateY(-2px);
+}
+
+#schedule .schedule-tab.active {
+  background: linear-gradient(
+    135deg,
+    var(--schedule-primary-dark),
+    var(--schedule-teal)
+  );
+
+  border-color: var(--schedule-teal);
+  color: #FFFFFF;
+
+  box-shadow: 0 4px 12px rgba(18, 59, 93, .20);
+}
+
+#schedule .schedule-tab-icon {
+  font-size: 17px;
+  line-height: 1;
+}
+
+
+/* ==========================================
+   7. CONTENT PANEL
+========================================== */
+
+#schedule .schedule-content {
+  min-height: 250px;
+  background: var(--schedule-card-bg);
+  border: 1px solid var(--schedule-border);
+  border-radius: 15px;
+  padding: 18px;
+  box-shadow: 0 4px 15px rgba(18, 59, 93, .055);
+}
+
+
+/* ==========================================
+   8. REPORT HEADER
+========================================== */
+
+#schedule .schedule-report {
+  width: 100%;
+  background: var(--schedule-card-bg);
+}
+
+#schedule .schedule-report-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 15px;
+  flex-wrap: wrap;
+  margin-bottom: 15px;
+}
+
+#schedule .schedule-report-header h3 {
+  color: var(--schedule-primary);
+  font-size: 19px;
+  font-weight: 800;
+  margin: 4px 0 5px;
+}
+
+#schedule .schedule-report-header p {
+  color: var(--schedule-muted);
+  font-size: 12px;
+  font-weight: 800;
+  margin: 0;
+}
+
+#schedule .schedule-shift-label {
+  display: inline-block;
+  color: var(--schedule-teal-dark);
+  background: var(--schedule-teal-light);
+  padding: 5px 10px;
+  border-radius: 6px;
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: .8px;
+}
+
+
+/* ==========================================
+   9. DATE BANNER
+========================================== */
+
+#schedule .schedule-date-banner {
+  background: linear-gradient(
+    135deg,
+    #E7F1F4,
+    #DDEEEB
+  );
+
+  border: 1px solid var(--schedule-border);
+  border-radius: 9px;
+
+  padding: 12px 15px;
+  margin-bottom: 18px;
+
+  color: var(--schedule-primary);
+  font-size: 12px;
+  font-weight: 800;
+  text-align: center;
+}
+
+
+/* ==========================================
+   10. ACTION BUTTONS
+========================================== */
+
+#schedule .schedule-action-buttons {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 9px;
+}
+
+#schedule .schedule-copy-btn,
+#schedule .schedule-copy-picture-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 7px;
+
+  min-height: 38px;
+  padding: 9px 15px;
+
+  border: 1px solid var(--schedule-primary);
+  border-radius: 8px;
+
+  background: linear-gradient(
+    135deg,
+    var(--schedule-primary),
+    var(--schedule-teal)
+  );
+
+  color: #FFFFFF;
+
+  font-family: inherit;
+  font-size: 12px;
+  font-weight: 800;
+
+  cursor: pointer;
+  transition: .2s ease;
+
+  box-shadow: 0 3px 8px rgba(18, 59, 93, .12);
+}
+
+#schedule .schedule-copy-btn:hover,
+#schedule .schedule-copy-picture-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 5px 12px rgba(18, 59, 93, .20);
+}
+
+#schedule .schedule-copy-picture-btn {
+  background: linear-gradient(
+    135deg,
+    #176B70,
+    #258C82
+  );
+
+  border-color: #176B70;
+}
+
+#schedule .schedule-copy-btn:disabled,
+#schedule .schedule-copy-picture-btn:disabled {
+  opacity: .65;
+  cursor: wait;
+  transform: none;
+}
+
+
+/* ==========================================
+   11. TABLE WRAPPER
+========================================== */
+
+#schedule .schedule-table-wrapper {
+  width: 100%;
+  overflow-x: auto;
+
+  border: 1px solid var(--schedule-border);
+  border-radius: 9px;
+
+  background: var(--schedule-table-bg);
+}
+
+
+/* ==========================================
+   12. COMMON TABLE
+========================================== */
+
+#schedule .schedule-table {
+  width: 100%;
+  min-width: 850px;
+  border-collapse: collapse;
+  background: var(--schedule-table-bg);
+}
+
+#schedule .schedule-table thead {
+  background: var(--schedule-primary-dark);
+}
+
+#schedule .schedule-table th {
+  padding: 13px 12px;
+  text-align: center;
+
+  color: #FFFFFF;
+  background: var(--schedule-primary-dark);
+
+  font-size: 12px;
+  font-weight: 800;
+  white-space: nowrap;
+
+  border: 1px solid var(--schedule-border-dark);
+}
+
+#schedule .schedule-table td {
+  padding: 12px;
+  color: var(--schedule-text);
+  font-size: 12px;
+
+  border: 1px solid var(--schedule-border);
+  vertical-align: middle;
+}
+
+#schedule .schedule-table tbody tr:hover {
+  background: #EDF6F5;
+}
+
+#schedule .schedule-sl {
+  color: var(--schedule-primary) !important;
+  text-align: center;
+  width: 50px;
+}
+
+#schedule .schedule-staff-name {
+  color: var(--schedule-primary) !important;
+  font-weight: 800 !important;
+  white-space: nowrap;
+}
+
+
+/* ==========================================
+   13. MAIN STAFF TABLE
+========================================== */
+
+#schedule .schedule-main-table {
+  width: 100%;
+  min-width: 1000px;
+  table-layout: fixed;
+  border-collapse: collapse;
+}
+
+#schedule .schedule-main-table th,
+#schedule .schedule-main-table td {
+  text-align: center;
+  vertical-align: middle;
+
+  border: 1px solid var(--schedule-border);
+  padding: 12px 8px;
+
+  overflow-wrap: break-word;
+  font-weight: 800 !important;
+}
+
+/* Column widths */
+
+#schedule .schedule-main-table th:nth-child(1) {
+  width: 6%;
+}
+
+#schedule .schedule-main-table th:nth-child(2) {
+  width: 11%;
+}
+
+#schedule .schedule-main-table th:nth-child(3) {
+  width: 10%;
+}
+
+#schedule .schedule-main-table th:nth-child(4) {
+  width: 12%;
+}
+
+#schedule .schedule-main-table th:nth-child(5) {
+  width: 19%;
+}
+
+#schedule .schedule-main-table th:nth-child(6) {
+  width: 42%;
+}
+
+
+/* Office merged cell */
+
+#schedule .schedule-main-table .schedule-office {
+  text-align: center;
+  vertical-align: middle;
+  font-weight: 800;
+
+  color: var(--schedule-primary) !important;
+  background: #EDF5F6 !important;
+}
+
+
+/* Task assigned merged cell */
+
+#schedule .schedule-main-table .schedule-task-cell {
+  text-align: center;
+  vertical-align: middle;
+  line-height: 1.8;
+
+  font-weight: 800;
+  padding: 15px 18px;
+
+  white-space: normal;
+  overflow-wrap: anywhere;
+
+  color: var(--schedule-teal-dark) !important;
+  background: #EAF4F2 !important;
+}
+
+
+/* Group headings */
+
+#schedule .schedule-main-table .schedule-group-heading td {
+  background: var(--schedule-primary-dark);
+  color: #FFFFFF;
+
+  font-size: 14px;
+  font-weight: 800;
+  text-align: center;
+  letter-spacing: .6px;
+
+  padding: 13px;
+  border: 1px solid var(--schedule-border-dark);
+}
+
+
+/* Staff group font colors - UNCHANGED */
+
+#schedule .schedule-main-table .schedule-staff-row.tl td {
+  color: #2B9B62;
+}
+
+#schedule .schedule-main-table .schedule-staff-row.senior td {
+  color: #1E53A3;
+}
+
+#schedule .schedule-main-table .schedule-staff-row.groupA td {
+  color: #BDCB4C;
+}
+
+#schedule .schedule-main-table .schedule-staff-row.groupB td {
+  color: #CD5937;
+}
+
+
+/* ==========================================
+   14. TASK BADGES
+========================================== */
+
+#schedule .schedule-task {
+  display: inline-block;
+  padding: 6px 9px;
+  border-radius: 7px;
+
+  font-size: 11px;
+  font-weight: 800;
+  line-height: 1.5;
+  min-width: 160px;
+}
+
+#schedule .schedule-task.tl {
+  background: #E5F5EC;
+  color: #2B9B62;
+}
+
+#schedule .schedule-task.senior {
+  background: #E7EEFC;
+  color: #1E53A3;
+}
+
+#schedule .schedule-task.groupA {
+  background: #F0F4DD;
+  color: #BDCB4C;
+}
+
+#schedule .schedule-task.groupB {
+  background: #FCEAE4;
+  color: #CD5937;
+}
+
+
+/* ==========================================
+   15. BREAK SCHEDULE
+========================================== */
+
+#schedule .schedule-break-tables-only {
+  width: 100%;
+  padding: 12px;
+
+  background: #F7FAFA;
+  border: 1px solid var(--schedule-border);
+  border-radius: 10px;
+}
+
+#schedule .break-table {
+  width: 100%;
+  min-width: 650px;
+
+  table-layout: fixed;
+  border-collapse: collapse !important;
+
+  border: 2px solid var(--schedule-primary);
+  background: #FFFFFF;
+}
+
+
+/* Every cell */
+
+#schedule .break-table th,
+#schedule .break-table td {
+  text-align: center;
+  vertical-align: middle;
+
+  padding: 12px 9px;
+  border: 1px solid var(--schedule-border-dark) !important;
+
+  font-size: 13px;
+  font-weight: 800 !important;
+}
+
+
+/* Main title */
+
+#schedule .break-table .break-schedule-title-row td {
+  background: var(--schedule-primary-dark);
+  color: #FFFFFF;
+
+  font-size: 17px;
+  font-weight: 800;
+  text-align: center;
+
+  padding: 16px 10px;
+  border: 1px solid var(--schedule-border-dark) !important;
+}
+
+
+/* Column header */
+
+#schedule .break-table .break-column-header th {
+  background: var(--schedule-teal-dark);
+  color: #FFFFFF;
+
+  font-size: 13px;
+  font-weight: 800;
+
+  border: 1px solid var(--schedule-border-dark) !important;
+  padding: 13px 10px;
+}
+
+
+/* Group heading */
+
+#schedule .break-table .break-group-row td {
+  background: var(--schedule-primary) !important;
+  color: #FFFFFF !important;
+
+  font-size: 14px;
+  font-weight: 800;
+  text-align: left;
+
+  padding: 12px 15px;
+  border: 1px solid var(--schedule-border-dark) !important;
+}
+
+
+/* Staff group colors - UNCHANGED */
+
+#schedule .break-table .break-staff-row.senior td {
+  background: #F0F4FC;
+  color: #1E53A3 !important;
+}
+
+#schedule .break-table .break-staff-row.groupA td {
+  background: #F5F7E9;
+  color: #BDCB4C !important;
+}
+
+#schedule .break-table .break-staff-row.groupB td {
+  background: #FDF0EB;
+  color: #CD5937 !important;
+}
+
+#schedule .break-table .break-staff-row.tl td {
+  background: #EAF6EF;
+  color: #2B9B62 !important;
+}
+
+
+/* Name column */
+
+#schedule .break-table .break-name-cell {
+  text-align: left;
+  padding-left: 15px;
+  font-weight: 800 !important;
+}
+
+
+/* Break columns */
+
+#schedule .break-table .break-first-cell,
+#schedule .break-table .break-second-cell,
+#schedule .break-table .break-third-cell {
+  text-align: center;
+  font-weight: 800 !important;
+}
+
+
+/* Hover */
+
+#schedule .break-table tbody tr.break-staff-row:hover td {
+  filter: brightness(.97);
+}
+
+
+/* Empty staff */
+
+#schedule .break-table .empty-table-cell {
+  background: var(--schedule-primary-light);
+  color: var(--schedule-primary);
+
+  text-align: center;
+  padding: 15px;
+
+  font-weight: 800 !important;
+}
+
+
+/* ==========================================
+   16. COPY PICTURE TABLE LAYOUT
+   Picture colors are controlled by JavaScript.
+   This section only controls table layout.
+========================================== */
+
+#schedule .schedule-break-tables-only .break-table {
+  width: 100%;
+  min-width: 0;
+
+  table-layout: fixed;
+  border-collapse: collapse !important;
+  border: 2px solid var(--schedule-primary) !important;
+}
+
+#schedule .schedule-break-tables-only .break-table th,
+#schedule .schedule-break-tables-only .break-table td {
+  border: 1px solid var(--schedule-border-dark) !important;
+  text-align: center;
+  white-space: normal;
+  font-weight: 800 !important;
+}
+
+#schedule .schedule-break-tables-only .break-table td.break-name-cell {
+  text-align: left;
+}
+
+
+/* ==========================================
+   17. LOADING
+========================================== */
+
+#schedule .schedule-loading {
+  min-height: 220px;
+
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 13px;
+
+  color: var(--schedule-primary);
+  font-size: 13px;
+  font-weight: 800;
+}
+
+#schedule .schedule-spinner {
+  width: 35px;
+  height: 35px;
+
+  border: 3px solid var(--schedule-border);
+  border-top-color: var(--schedule-teal);
+
+  border-radius: 50%;
+  animation: scheduleSpin .8s linear infinite;
+}
+
+@keyframes scheduleSpin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+
+/* ==========================================
+   18. EMPTY STATE
+========================================== */
+
+#schedule .schedule-empty {
+  min-height: 190px;
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+
+  text-align: center;
+  padding: 25px;
+}
+
+#schedule .schedule-empty-icon {
+  font-size: 35px;
+  margin-bottom: 10px;
+}
+
+#schedule .schedule-empty h3 {
+  color: var(--schedule-primary);
+  font-size: 16px;
+  font-weight: 800;
+  margin: 0 0 7px;
+}
+
+#schedule .schedule-empty p {
+  color: var(--schedule-muted);
+  font-size: 12px;
+  font-weight: 800;
+  margin: 0;
+}
+
+
+/* ==========================================
+   19. ERROR
+========================================== */
+
+#schedule .schedule-error {
+  text-align: center;
+  padding: 35px 15px;
+}
+
+#schedule .schedule-error > div {
+  font-size: 35px;
+  margin-bottom: 10px;
+}
+
+#schedule .schedule-error h3 {
+  color: var(--schedule-error);
+  font-size: 17px;
+  font-weight: 800;
+}
+
+#schedule .schedule-error p {
+  color: var(--schedule-muted);
+  font-size: 12px;
+  font-weight: 800;
+  margin-bottom: 18px;
+}
+
+#schedule .schedule-error button {
+  border: none;
+
+  background: var(--schedule-primary);
+  color: #FFFFFF;
+
+  padding: 10px 20px;
+  border-radius: 8px;
+
+  font-weight: 800;
+  cursor: pointer;
+  transition: .2s ease;
+}
+
+#schedule .schedule-error button:hover {
+  background: var(--schedule-teal-dark);
+}
+
+
+/* ==========================================
+   20. RESPONSIVE - TABLET
+========================================== */
+
+@media (max-width: 900px) {
+
+  #schedule .schedule-tabs {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  #schedule .schedule-content {
+    padding: 13px;
+  }
+
+}
+
+
+/* ==========================================
+   21. RESPONSIVE - MOBILE
+========================================== */
+
+@media (max-width: 600px) {
+
+  #schedule .section-header {
+    align-items: flex-start;
+  }
+
+  #schedule .section-header h2 {
+    font-size: 21px;
+  }
+
+  #schedule .schedule-date-area {
+    width: 100%;
+    justify-content: space-between;
+  }
+
+  #schedule .schedule-date-area input {
+    max-width: 165px;
+  }
+
+  #schedule .schedule-tabs {
+    grid-template-columns: 1fr 1fr;
+    gap: 8px;
+  }
+
+  #schedule .schedule-tab {
+    min-height: 54px;
+    padding: 9px 7px;
+    font-size: 11px;
+    gap: 5px;
+  }
+
+  #schedule .schedule-tab-icon {
+    font-size: 15px;
+  }
+
+  #schedule .schedule-content {
+    padding: 10px;
+  }
+
+  #schedule .schedule-report-header h3 {
+    font-size: 16px;
+  }
+
+  #schedule .schedule-action-buttons {
+    width: 100%;
+  }
+
+  #schedule .schedule-copy-btn,
+  #schedule .schedule-copy-picture-btn {
+    flex: 1;
+    padding: 9px 8px;
+    font-size: 11px;
+  }
+
+  #schedule .schedule-date-banner {
+    font-size: 11px;
+    line-height: 1.8;
+  }
+
+  #schedule .schedule-break-tables-only {
+    padding: 7px;
+  }
+
+}
+
+
+/* ==========================================
+   22. EXTRA SMALL MOBILE
+========================================== */
+
+@media (max-width: 380px) {
+
+  #schedule .schedule-tabs {
+    grid-template-columns: 1fr;
+  }
+
+}

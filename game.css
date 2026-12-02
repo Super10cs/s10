@@ -1,0 +1,963 @@
+
+/************************************************************
+ * SUPER10 ZENTRIX
+ * GAME SEARCH - CLEAN & FIXED STYLESHEET
+ * SCOPE: #game-search
+ ************************************************************/
+
+
+/* ==========================================================
+   01. MAIN THEME COLORS
+========================================================== */
+
+#game-search {
+
+    --game-bg: #101a2e;
+    --game-panel: rgba(18,27,47,.96);
+    --game-card-bg: #1b2940;
+
+    --game-gold: #d4af37;
+    --game-light-gold: #ffe7a0;
+    --game-deep-gold: #b8942e;
+
+    --game-text: #f5f0df;
+    --game-heading: #ffe7a0;
+    --game-muted: #b9b1a0;
+
+    --game-border: rgba(212,175,55,.25);
+    --game-border-hover: rgba(255,215,100,.65);
+
+    --game-green: #48d7a0;
+    --game-red: #ff858e;
+
+    color: var(--game-text);
+}
+
+
+/* ==========================================================
+   02. HEADINGS & TEXT
+========================================================== */
+
+#game-search h1,
+#game-search h2,
+#game-search .page-title {
+
+    color: #000000 !important;
+}
+
+#game-search h3,
+#game-search .section-title {
+
+    color: #ffff00 !important;
+}
+
+#game-search p,
+#game-search .section-subtitle {
+
+    color: #000000 !important;
+}
+
+#game-search h1 i,
+#game-search h2 i,
+#game-search h3 i {
+
+    color: var(--game-gold) !important;
+}
+
+
+/* ==========================================================
+   03. CATEGORY CONTAINER
+========================================================== */
+
+#game-search .game-categories {
+
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+
+    gap: 10px;
+
+    margin: 18px 0 20px;
+    padding: 14px;
+
+    border: 1px solid var(--game-border);
+    border-radius: 17px;
+
+    background: linear-gradient(
+        135deg,
+        rgba(212,175,55,.10),
+        rgba(15,25,45,.85)
+    );
+}
+
+
+/* ==========================================================
+   04. CATEGORY BUTTONS
+========================================================== */
+
+#game-search .game-categories .category-btn {
+
+    min-height: 39px;
+    padding: 9px 17px;
+
+    border: 1px solid rgba(212,175,55,.35);
+    border-radius: 11px;
+
+    background: linear-gradient(
+        135deg,
+        #182c68,
+        #101d48
+    );
+
+    color: #ffffff;
+
+    font: inherit;
+    font-weight: 700;
+
+    cursor: pointer;
+
+    transition:
+        background .2s ease,
+        color .2s ease,
+        border-color .2s ease,
+        transform .2s ease,
+        box-shadow .2s ease;
+}
+
+
+/* Category Hover */
+
+#game-search .game-categories .category-btn:hover {
+
+    background: linear-gradient(
+        135deg,
+        #29458f,
+        #182c68
+    );
+
+    color: #ffffff;
+
+    border-color: var(--game-gold);
+
+    transform: translateY(-1px);
+}
+
+
+/* Category Active */
+
+#game-search .game-categories .category-btn.active {
+
+    background: linear-gradient(
+        110deg,
+        var(--game-gold),
+        var(--game-light-gold)
+    );
+
+    color: #17130a !important;
+
+    border-color: var(--game-light-gold);
+
+    box-shadow: 0 6px 20px rgba(212,175,55,.25);
+}
+
+
+/* ==========================================================
+   05. SEARCH TOOLBAR PANEL
+========================================================== */
+
+#game-search .game-search-tools {
+
+    padding: 18px;
+
+    border: 1px solid var(--game-border);
+    border-radius: 18px;
+
+    background: linear-gradient(
+        145deg,
+        var(--game-panel),
+        rgba(12,20,36,.98)
+    );
+
+    box-shadow: 0 14px 36px rgba(0,0,0,.20);
+}
+
+
+/* ==========================================================
+   06. SEARCH TOOLBAR LAYOUT
+========================================================== */
+
+#game-search .game-search-toolbar {
+
+    display: grid;
+
+    grid-template-columns:
+        minmax(220px,1fr)
+        minmax(120px,150px)
+        minmax(170px,210px)
+        auto;
+
+    gap: 12px;
+
+    align-items: end;
+}
+
+
+/* ==========================================================
+   07. SEARCH INPUT WRAPPER
+========================================================== */
+
+#game-search .game-search-input-wrap {
+
+    position: relative;
+
+    display: flex;
+    align-items: center;
+
+    min-width: 0;
+}
+
+
+/* Search Icon */
+
+#game-search .game-search-search-icon {
+
+    position: absolute;
+    left: 14px;
+
+    color: var(--game-gold);
+
+    font-size: 25px;
+
+    pointer-events: none;
+}
+
+
+/* ==========================================================
+   08. SEARCH INPUT & DROPDOWNS
+========================================================== */
+
+#game-search #gameSearchInput,
+#game-search #gameProviderSelect,
+#game-search #gameStatusFilter,
+#game-search .game-status-select {
+
+    width: 100%;
+    min-height: 46px;
+
+    padding: 10px 12px;
+
+    border: 1px solid var(--game-border);
+    border-radius: 11px;
+
+    outline: none;
+
+    background: rgba(7,13,25,.85);
+
+    color: var(--game-text);
+
+    font: inherit;
+    font-size: 13px;
+
+    transition: .2s ease;
+}
+
+
+/* Search Input Padding */
+
+#game-search #gameSearchInput {
+
+    padding: 10px 42px 10px 43px;
+}
+
+
+/* Placeholder */
+
+#game-search #gameSearchInput::placeholder {
+
+    color: #928a76;
+}
+
+
+/* Input Focus */
+
+#game-search #gameSearchInput:focus,
+#game-search #gameProviderSelect:focus,
+#game-search #gameStatusFilter:focus,
+#game-search .game-status-select:focus {
+
+    border-color: var(--game-gold);
+
+    box-shadow: 0 0 0 3px rgba(212,175,55,.13);
+}
+
+
+/* Dropdown Options */
+
+#game-search #gameProviderSelect option,
+#game-search #gameStatusFilter option,
+#game-search .game-status-select option {
+
+    background: #172238;
+    color: #ffffff;
+}
+
+
+/* ==========================================================
+   09. SEARCH CLEAR BUTTON
+========================================================== */
+
+#game-search #gameSearchClear,
+#game-search .game-search-clear {
+
+    position: absolute;
+    right: 9px;
+
+    display: grid;
+    place-items: center;
+
+    width: 28px;
+    height: 28px;
+
+    padding: 0;
+
+    border: 0;
+    border-radius: 8px;
+
+    background: transparent;
+
+    color: var(--game-light-gold);
+
+    font-size: 22px;
+
+    cursor: pointer;
+
+    transition: .2s ease;
+}
+
+#game-search #gameSearchClear:hover,
+#game-search .game-search-clear:hover {
+
+    background: rgba(212,175,55,.13);
+
+    color: #ffffff;
+}
+
+
+/* ==========================================================
+   10. FILTER LABELS
+========================================================== */
+
+#game-search .game-provider-filter {
+
+    display: grid;
+    gap: 6px;
+
+    color: var(--game-muted);
+
+    font-size: 10px;
+    font-weight: 800;
+
+    letter-spacing: 1.1px;
+}
+
+
+/* ==========================================================
+   11. REFRESH BUTTON
+========================================================== */
+
+#game-search .game-refresh-btn {
+
+    min-height: 46px;
+
+    padding: 0 17px;
+
+    border: 1px solid var(--game-gold);
+    border-radius: 11px;
+
+    background: linear-gradient(
+        110deg,
+        var(--game-gold),
+        var(--game-light-gold)
+    );
+
+    color: #17130a !important;
+
+    font: inherit;
+    font-weight: 750;
+
+    cursor: pointer;
+    white-space: nowrap;
+
+    transition: .2s ease;
+}
+
+
+/* Refresh Hover */
+
+#game-search .game-refresh-btn:hover {
+
+    border-color: var(--game-light-gold);
+
+    background: linear-gradient(
+        110deg,
+        var(--game-light-gold),
+        var(--game-gold)
+    );
+
+    transform: translateY(-1px);
+}
+
+
+/* Refresh Disabled */
+
+#game-search .game-refresh-btn:disabled {
+
+    opacity: .65;
+    cursor: wait;
+}
+
+
+/* Refresh Loading */
+
+#game-search .game-refresh-btn.is-loading {
+
+    animation: gamePulse 1s infinite alternate;
+}
+
+
+@keyframes gamePulse {
+
+    to {
+        opacity: .65;
+    }
+}
+
+
+/* ==========================================================
+   12. GAME STATUS FILTER
+========================================================== */
+
+#game-search .game-status-filter {
+
+    display: flex;
+    align-items: center;
+
+    gap: 10px;
+
+    margin: 15px 0;
+}
+
+#game-search .game-status-filter label {
+
+    color: var(--game-light-gold);
+
+    font-size: 13px;
+    font-weight: 700;
+}
+
+
+/* ==========================================================
+   13. RESULT SUMMARY
+========================================================== */
+
+#game-search .game-search-summary {
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    gap: 12px;
+
+    margin: 18px 0 12px;
+    padding: 13px 15px;
+
+    border: 1px solid rgba(212,175,55,.18);
+    border-radius: 12px;
+
+    background: rgba(255,255,255,.035);
+}
+
+
+#game-search .game-search-summary > div:first-child {
+
+    display: flex;
+    align-items: center;
+
+    gap: 12px;
+}
+
+
+#game-search .game-summary-label {
+
+    color: var(--game-muted);
+
+    font-size: 10px;
+    font-weight: 850;
+
+    letter-spacing: 1px;
+}
+
+
+#game-search #gameResultCount {
+
+    color: var(--game-light-gold);
+
+    font-size: 22px;
+    line-height: 1;
+}
+
+
+#game-search .game-search-meta {
+
+    color: #a99d82;
+
+    font-size: 12px;
+    text-align: right;
+}
+
+
+/* ==========================================================
+   14. STATUS MESSAGES
+========================================================== */
+
+#game-search .game-search-status {
+
+    min-height: 18px;
+
+    margin: 10px 2px 14px;
+
+    color: var(--game-muted);
+
+    font-size: 12px;
+}
+
+
+#game-search .game-search-status.is-success {
+
+    color: var(--game-green);
+}
+
+
+#game-search .game-search-status.is-error {
+
+    color: var(--game-red);
+}
+
+
+#game-search .game-search-status.is-loading {
+
+    color: var(--game-light-gold);
+}
+
+
+/* ==========================================================
+   15. GAME RESULTS GRID
+========================================================== */
+
+#game-search .game-results-grid {
+
+    display: grid;
+
+    grid-template-columns: repeat(
+        auto-fill,
+        minmax(190px,1fr)
+    );
+
+    gap: 13px;
+}
+
+
+/* ==========================================================
+   16. GAME CARD
+========================================================== */
+
+#game-search .game-card {
+
+    min-width: 0;
+    min-height: 166px;
+
+    overflow: hidden;
+
+    padding: 14px;
+
+    border: 1px solid rgba(212,175,55,.20);
+    border-radius: 15px;
+
+    background:
+        radial-gradient(
+            circle at 100% 0%,
+            rgba(212,175,55,.12),
+            transparent 42%
+        ),
+        linear-gradient(
+            145deg,
+            rgba(31,43,65,.94),
+            rgba(14,23,40,.97)
+        );
+
+    transition:
+        transform .2s,
+        border-color .2s,
+        box-shadow .2s;
+}
+
+
+/* Card Hover */
+
+#game-search .game-card:hover {
+
+    transform: translateY(-3px);
+
+    border-color: var(--game-border-hover);
+
+    box-shadow: 0 12px 25px rgba(0,0,0,.25);
+}
+
+
+/* ==========================================================
+   17. GAME CARD TOP & FOOTER
+========================================================== */
+
+#game-search .game-card-topline,
+#game-search .game-card-footer {
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    gap: 8px;
+}
+
+
+/* ==========================================================
+   18. PROVIDER BADGE
+========================================================== */
+
+#game-search .game-provider-badge {
+
+    max-width: calc(100% - 18px);
+
+    overflow: hidden;
+
+    padding: 5px 9px;
+
+    border: 1px solid rgba(212,175,55,.27);
+    border-radius: 7px;
+
+    background: rgba(212,175,55,.10);
+
+    color: #e8cc75;
+
+    font-size: 9px;
+    font-weight: 850;
+
+    letter-spacing: .8px;
+
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+
+
+/* ==========================================================
+   19. GAME ACTIVE DOT
+========================================================== */
+
+#game-search .game-active-dot {
+
+    width: 8px;
+    height: 8px;
+
+    flex: 0 0 8px;
+
+    border-radius: 50%;
+
+    background: var(--game-green);
+
+    box-shadow: 0 0 10px rgba(72,215,160,.6);
+}
+
+
+#game-search .game-active-dot.is-inactive {
+
+    background: var(--game-red);
+
+    box-shadow: 0 0 8px rgba(255,133,142,.45);
+}
+
+
+/* ==========================================================
+   20. GAME CARD ICON
+========================================================== */
+
+#game-search .game-card-icon {
+
+    display: grid;
+    place-items: center;
+
+    width: 42px;
+    height: 42px;
+
+    margin: 15px 0 10px;
+
+    border: 1px solid rgba(212,175,55,.25);
+    border-radius: 12px;
+
+    background: linear-gradient(
+        145deg,
+        rgba(212,175,55,.18),
+        rgba(255,231,160,.09)
+    );
+
+    color: var(--game-light-gold);
+
+    font-size: 23px;
+}
+
+
+/* ==========================================================
+   21. GAME NAME
+========================================================== */
+
+#game-search .game-card h3 {
+
+    min-height: 38px;
+
+    margin: 0 0 12px;
+
+    color: #fff9e8 !important;
+
+    font-size: 14px;
+    font-weight: 800;
+
+    line-height: 1.4;
+
+    overflow-wrap: anywhere;
+}
+
+
+/* ==========================================================
+   22. GAME CARD FOOTER
+========================================================== */
+
+#game-search .game-card-footer {
+
+    padding-top: 9px;
+
+    border-top: 1px solid rgba(212,175,55,.14);
+
+    color: #b5aa91;
+
+    font-size: 10px;
+}
+
+
+/* Game Status */
+
+#game-search .game-card-status {
+
+    font-size: 9px;
+    font-weight: 900;
+
+    letter-spacing: .8px;
+}
+
+
+#game-search .game-card-status.is-active {
+
+    color: var(--game-green);
+}
+
+
+#game-search .game-card-status.is-inactive {
+
+    color: var(--game-red);
+}
+
+
+/* ==========================================================
+   23. EMPTY STATE
+========================================================== */
+
+#game-search .game-empty-state {
+
+    grid-column: 1/-1;
+
+    display: grid;
+    justify-items: center;
+
+    gap: 8px;
+
+    padding: 38px 16px;
+
+    border: 1px dashed rgba(212,175,55,.30);
+    border-radius: 14px;
+
+    color: var(--game-muted);
+
+    text-align: center;
+}
+
+
+#game-search .game-empty-icon {
+
+    color: #e4c45f;
+
+    font-size: 32px;
+}
+
+
+#game-search .game-empty-state strong {
+
+    color: var(--game-text);
+
+    font-size: 15px;
+}
+
+
+#game-search .game-empty-state span {
+
+    font-size: 12px;
+}
+
+
+/* ==========================================================
+   24. BUTTON FOCUS
+========================================================== */
+
+#game-search button:focus-visible,
+#game-search select:focus-visible,
+#game-search input:focus-visible {
+
+    outline: 2px solid var(--game-light-gold);
+    outline-offset: 3px;
+}
+
+
+/* ==========================================================
+   25. TABLET RESPONSIVE
+========================================================== */
+
+@media (max-width: 900px) {
+
+    #game-search .game-search-toolbar {
+
+        grid-template-columns: 1fr 1fr;
+    }
+
+    #game-search .game-search-input-wrap {
+
+        grid-column: 1/-1;
+    }
+
+    #game-search .game-refresh-btn {
+
+        width: 100%;
+    }
+
+}
+
+
+@media (max-width: 760px) {
+
+    #game-search .game-results-grid {
+
+        grid-template-columns: repeat(
+            auto-fill,
+            minmax(150px,1fr)
+        );
+    }
+
+}
+
+
+/* ==========================================================
+   26. MOBILE RESPONSIVE
+========================================================== */
+
+@media (max-width: 480px) {
+
+    #game-search .game-categories {
+
+        gap: 7px;
+        padding: 10px;
+    }
+
+    #game-search .game-categories .category-btn {
+
+        min-height: 35px;
+
+        padding: 7px 11px;
+
+        font-size: 12px;
+    }
+
+    #game-search .game-search-tools {
+
+        padding: 12px;
+    }
+
+    #game-search .game-search-toolbar {
+
+        grid-template-columns: 1fr;
+    }
+
+    #game-search .game-search-input-wrap {
+
+        grid-column: auto;
+    }
+
+    #game-search .game-search-summary {
+
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    #game-search .game-search-meta {
+
+        text-align: left;
+    }
+
+    #game-search .game-results-grid {
+
+        grid-template-columns: repeat(
+            2,
+            minmax(0,1fr)
+        );
+
+        gap: 9px;
+    }
+
+    #game-search .game-card {
+
+        min-height: 155px;
+
+        padding: 11px;
+    }
+
+    #game-search .game-card h3 {
+
+        font-size: 12px;
+    }
+
+}
+
+
+/************************************************************
+ * END OF SUPER10 ZENTRIX GAME SEARCH CSS
+ *
+ * QUICK EDIT GUIDE:
+ *
+ * Main Background  = --game-bg
+ * Panel Background = --game-panel
+ * Card Background  = --game-card-bg
+ * Main Gold        = --game-gold
+ * Light Gold       = --game-light-gold
+ * Main Text        = --game-text
+ * Heading          = --game-heading
+ * Muted Text       = --game-muted
+ * Border           = --game-border
+ * Success          = --game-green
+ * Error            = --game-red
+ *
+ * CSS SCOPE: #game-search
+ ************************************************************/

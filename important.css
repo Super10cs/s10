@@ -1,0 +1,292 @@
+
+/* =========================================
+   SUPER10 ZENTRIX
+   IMPORTANT PAGE
+   Soft Cream + Gold Theme
+   ========================================= */
+
+/* Main Category Buttons */
+.important-categories {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin: 20px 0 25px;
+}
+
+.category-btn {
+    border: 1px solid #e4d4ad;
+    background: #fffdf7;
+    color: #725b2b;
+    padding: 11px 20px;
+    border-radius: 9px;
+    font-weight: 700;
+    font-size: 13px;
+    cursor: pointer;
+    transition: all .25s ease;
+}
+
+.category-btn:hover,
+.category-btn.active {
+    background: #d4af37;
+    color: #ffffff;
+    border-color: #d4af37;
+    box-shadow: 0 4px 10px rgba(212,175,55,.20);
+}
+
+.category-btn:active {
+    transform: scale(.97);
+}
+
+/* Important Content */
+.important-content {
+    width: 100%;
+    min-height: 150px;
+}
+
+/* Group Section */
+.important-group {
+    margin-bottom: 28px;
+    padding: 18px;
+    background: #fffdf8;
+    border: 1px solid #eee4cf;
+    border-radius: 13px;
+    box-shadow: 0 3px 12px rgba(90,70,30,.05);
+}
+
+.important-group h3 {
+    color: #725b2b;
+    font-size: 17px;
+    font-weight: 700;
+    margin: 0 0 15px;
+    padding-bottom: 10px;
+    border-bottom: 1px solid #eadfca;
+}
+
+/* Link Button Grid */
+.important-links {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(125px, 1fr));
+    gap: 11px;
+}
+
+/* Individual Link Card */
+.important-links .link-card {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 43px;
+    padding: 11px 12px;
+    margin: 0;
+    border-radius: 9px;
+    text-align: center;
+    text-decoration: none;
+    color: #ffffff;
+    font-size: 13px;
+    font-weight: 700;
+    line-height: 1.4;
+    cursor: pointer;
+    transition: all .25s ease;
+    box-shadow: 0 3px 9px rgba(0,0,0,.09);
+    overflow-wrap: anywhere;
+}
+
+.important-links .link-card span {
+    color: inherit;
+}
+
+.important-links .link-card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 7px 16px rgba(0,0,0,.16);
+    filter: brightness(1.08);
+}
+
+/* Loading and Empty Message */
+.important-loading,
+.important-empty {
+    color: #8b806b;
+    padding: 25px 15px;
+    text-align: center;
+    background: #fffdf8;
+    border: 1px dashed #e4d4ad;
+    border-radius: 10px;
+    font-size: 14px;
+}
+
+/* =========================================
+   IMPORTANT LINK COLOR CLASSES
+   ========================================= */
+
+.FN { background:#b3f5fd; color:#333; }
+.NF { background:#d9d2e9; color:#333; }
+.GEINE { background:#1976D2; }
+.Super { background:#cf0067; }
+.Extension { background:#0620f2; }
+
+.Darazplay {
+    background:linear-gradient(135deg,#022C22,#065F46,#14532D);
+    color:#FFFFFF;
+}
+
+.KV8 { background:#5d2b08; }
+.Heybaji { background:#0075cf; }
+.Jeetbangla { background:#ee863d; }
+
+.Jeetway {
+    background:linear-gradient(135deg,#0F172A,#334155,#1E293B);
+    color:#FFFFFF;
+}
+
+.Superbaji {
+    background:linear-gradient(135deg,#0C4A6E,#1D4ED8,#312E81);
+    color:#FFFFFF;
+}
+
+.SBJ66 { background:#146067; }
+.BetJDB { background:#18181B; color:#FACC15; }
+
+.BN88 {
+    background:linear-gradient(135deg,#042F2E,#0F766E,#164E63);
+    color:#FFFFFF;
+}
+
+.BDVegas {
+    background:linear-gradient(135deg,#2E1065,#581C87,#312E81);
+    color:#FFFFFF;
+}
+
+.CPC88 { background:#2ec5d3; color:#ffff00; }
+
+.Deshi777 {
+    background:linear-gradient(135deg,#450A0A,#991B1B,#431407);
+    color:#FFFFFF;
+}
+
+.BetVisa { background:#0288D1; }
+.Wicket { background:#ff871a; }
+.Velki { background:#6D4C41; }
+.Saba { background:#455A64; }
+.Microsoft { background:#001776; }
+.Outlook { background:#8E24AA; }
+.Agent { background:#039BE5; }
+.Tunepay { background:#ff0000; }
+.Domain { background:#0620f2; }
+.Priority { background:#3fa9a2; }
+.addabet { background:#003c6b; }
+.BETBABU { background:#701f04; }
+.BETKASH { background:#78727e; }
+.BetJeet { background:#ff785a; }
+.Jitbex { background:#19aefe; }
+.Royale777 { background:#454545; }
+.BETKRIKYA { background:#fee300; color:#333; }
+.ICCWIN { background:#0b2270; }
+.JAYAWIN { background:#5d8988; }
+.LCSOP { background:#1976D2; }
+.TGSOP { background:#146067; }
+.foot { background:#1976D2; }
+.cric { background:#146067; }
+.black { background:#000000; }
+.Indigo { background:#312E81; }
+.Dark-Green { background:#14532D; }
+.Purple { background:#581C87; }
+
+.Blue-Purple {
+    background:linear-gradient(135deg,#172554,#4338CA,#701A75);
+    color:#FFFFFF;
+}
+
+/* =========================================
+   RESPONSIVE DESIGN
+   ========================================= */
+
+@media (max-width: 768px) {
+
+    .important-categories {
+        gap: 8px;
+    }
+
+    .category-btn {
+        padding: 9px 13px;
+        font-size: 12px;
+    }
+
+    .important-group {
+        padding: 14px;
+        margin-bottom: 18px;
+    }
+
+    .important-group h3 {
+        font-size: 15px;
+    }
+
+    .important-links {
+        grid-template-columns: repeat(auto-fill, minmax(105px, 1fr));
+        gap: 9px;
+    }
+
+    .important-links .link-card {
+        min-height: 40px;
+        padding: 10px 8px;
+        font-size: 12px;
+    }
+}
+
+@media (max-width: 420px) {
+
+    .important-links {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .category-btn {
+        padding: 8px 11px;
+        font-size: 11px;
+    }
+}
+/* =========================================
+   IMPORTANT - EXTRA COLOR CLASSES
+   ========================================= */
+
+.pgt {
+    background: linear-gradient(135deg, #263238, #546E7A);
+    color: #FFFFFF;
+}
+
+.Extension {
+    background: linear-gradient(135deg, #172554, #2563EB);
+    color: #FFFFFF;
+}
+
+.birthday {
+    background: linear-gradient(135deg, #AD1457, #EC407A);
+    color: #FFFFFF;
+}
+
+.Indigo {
+    background: linear-gradient(135deg, #1A237E, #5C6BC0);
+    color: #FFFFFF;
+}
+
+.break {
+    background: linear-gradient(135deg, #00695C, #26A69A);
+    color: #FFFFFF;
+}
+
+.promo {
+    background: linear-gradient(135deg, #E65100, #FF9800);
+    color: #FFFFFF;
+}
+
+.otp {
+    background: linear-gradient(135deg, #4527A0, #9575CD);
+    color: #FFFFFF;
+}
+
+.failure {
+    background: linear-gradient(135deg, #B71C1C, #EF5350);
+    color: #FFFFFF;
+}
+
+.roster {
+    background: linear-gradient(135deg, #37474F, #78909C);
+    color: #FFFFFF;
+}
+

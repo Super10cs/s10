@@ -1,0 +1,880 @@
+/* =====================================================
+   SUPER10 ZENTRIX
+   LIVE PENDING - PREMIUM DESIGN
+   ===================================================== */
+
+#live-pending {
+    --pending-radius: 15px;
+    --pending-text: #f4f7ff;
+    --pending-muted: #aebbd0;
+    --pending-border: rgba(255,255,255,.12);
+    width: 100%;
+}
+
+/* MAIN CONTAINER */
+
+#live-pending .live-pending-container {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    padding: 6px 0 30px;
+    box-sizing: border-box;
+}
+
+/* TOOLBAR */
+
+#live-pending .pending-toolbar {
+    width: 100%;
+    min-height: 48px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    padding: 9px 13px;
+    box-sizing: border-box;
+    border: 1px solid rgba(117,163,235,.22);
+    border-radius: 11px;
+    background: linear-gradient(110deg,#101d35,#182c4d);
+}
+
+#live-pending .pending-toolbar-info {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 9px;
+    color: #dce9ff;
+    font-size: 12px;
+    font-weight: 900;
+    letter-spacing: .5px;
+}
+
+#live-pending .pending-live-indicator {
+    width: 9px;
+    height: 9px;
+    flex-shrink: 0;
+    border-radius: 50%;
+    background: #39e58b;
+    box-shadow: 0 0 10px rgba(57,229,139,.8);
+    animation: pendingPulse 1.6s infinite;
+}
+
+@keyframes pendingPulse {
+    50% { opacity: .45; }
+}
+
+#live-pending .pending-updated {
+    color: #9eacc3;
+    font-size: 11px;
+    font-weight: 600;
+    letter-spacing: 0;
+}
+
+#live-pending .pending-refresh-btn {
+    min-height: 32px;
+    padding: 7px 13px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 7px;
+    border: 1px solid rgba(116,174,255,.4);
+    border-radius: 8px;
+    background: #244b7e;
+    color: #fff;
+    font-size: 11px;
+    font-weight: 900;
+    cursor: pointer;
+    transition: .2s ease;
+}
+
+#live-pending .pending-refresh-btn:hover {
+    background: #3670b4;
+    transform: translateY(-1px);
+}
+
+/* TABLE SECTION */
+
+#live-pending .pending-table-section {
+    --pending-bg: #111d31;
+    --pending-header: #1d3658;
+    --pending-accent: #8ebdff;
+    --pending-soft: rgba(142,189,255,.12);
+    --pending-row: rgba(255,255,255,.025);
+    --pending-total: rgba(255,255,255,.075);
+
+    width: 100%;
+    min-width: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 7px;
+}
+
+/* COPY ACTION BAR - OUTSIDE TABLE */
+
+#live-pending .pending-action-bar {
+    width: 100%;
+    min-height: 37px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+    padding: 4px 2px;
+    box-sizing: border-box;
+}
+
+#live-pending .pending-action-label {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    color: #b9c9e2;
+    font-size: 11px;
+    font-weight: 900;
+    letter-spacing: .8px;
+}
+
+#live-pending .pending-action-label i {
+    color: #82b6ff;
+}
+
+#live-pending .pending-copy-picture {
+    flex-shrink: 0;
+    min-height: 31px;
+    padding: 6px 12px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 7px;
+    border: 1px solid rgba(132,177,255,.48);
+    border-radius: 8px;
+    background: linear-gradient(135deg,#244d80,#18375f);
+    color: #f5f9ff;
+    font-size: 11px;
+    font-weight: 900;
+    cursor: pointer;
+    box-shadow: 0 3px 10px rgba(0,0,0,.18);
+    transition: .2s ease;
+}
+
+#live-pending .pending-copy-picture:hover {
+    border-color: #b7d5ff;
+    background: linear-gradient(135deg,#3975b9,#28538a);
+    transform: translateY(-1px);
+}
+
+#live-pending .pending-copy-picture:disabled {
+    opacity: .6;
+    cursor: wait;
+    transform: none;
+}
+
+/* TABLE CARD BASE */
+
+#live-pending .pending-table-card {
+    min-width: 0;
+    width: 100%;
+    overflow: hidden;
+    border: 1px solid var(--pending-border);
+    border-radius: var(--pending-radius);
+    background: var(--pending-bg);
+    color: var(--pending-text);
+    box-shadow: 0 8px 25px rgba(0,0,0,.22);
+}
+
+/* ALL BRAND - NAVY & GOLD */
+
+#live-pending .pending-allbrand-section {
+    --pending-bg: #101c32;
+    --pending-header: #183968;
+    --pending-accent: #f2cd72;
+    --pending-soft: rgba(242,205,114,.13);
+    --pending-row: rgba(255,255,255,.025);
+    --pending-total: rgba(242,205,114,.09);
+}
+
+#live-pending .pending-allbrand-card {
+    border: 1px solid rgba(215,177,91,.62);
+    box-shadow:
+        0 9px 30px rgba(0,0,0,.25),
+        inset 0 0 0 1px rgba(255,220,143,.035);
+}
+
+/* INDIVIDUAL BRAND COLORS */
+
+#live-pending .pending-brand-card[data-brand="DARAZPLAY"] {
+    --pending-bg: #10291f;
+    --pending-header: #18583d;
+    --pending-accent: #78e5a6;
+    --pending-soft: rgba(120,229,166,.14);
+    --pending-total: rgba(120,229,166,.09);
+}
+
+#live-pending .pending-brand-card[data-brand="KV8"] {
+    --pending-bg: #2a1d10;
+    --pending-header: #79501d;
+    --pending-accent: #ffd184;
+    --pending-soft: rgba(255,209,132,.14);
+    --pending-total: rgba(255,209,132,.09);
+}
+
+#live-pending .pending-brand-card[data-brand="HEYBAJI"] {
+    --pending-bg: #152238;
+    --pending-header: #2e5489;
+    --pending-accent: #9fc6ff;
+    --pending-soft: rgba(159,198,255,.14);
+    --pending-total: rgba(159,198,255,.09);
+}
+
+#live-pending .pending-brand-card[data-brand="JEETBANGLA"] {
+    --pending-bg: #1e1e1e;
+    --pending-header: #000000;
+    --pending-accent: #ff8308;
+    --pending-soft: rgba(121,228,236,.14);
+    --pending-total: rgba(121,228,236,.09);
+}
+
+#live-pending .pending-brand-card[data-brand="JEETWAY"] {
+    --pending-bg: #2c1725;
+    --pending-header: #793453;
+    --pending-accent: #ff9fc9;
+    --pending-soft: rgba(255,159,201,.14);
+    --pending-total: rgba(255,159,201,.09);
+}
+
+#live-pending .pending-brand-card[data-brand="SUPERBAJI"] {
+    --pending-bg: #152238;
+    --pending-header: #2e5489;
+    --pending-accent: #9fc6ff;
+    --pending-soft: rgba(159,198,255,.14);
+    --pending-total: rgba(159,198,255,.09);
+}
+
+#live-pending .pending-brand-card[data-brand="SBJ66"] {
+    --pending-bg: #10272d;
+    --pending-header: #17616d;
+    --pending-accent: #79e4ec;
+    --pending-soft: rgba(121,228,236,.14);
+    --pending-total: rgba(121,228,236,.09);
+}
+
+#live-pending .pending-brand-card[data-brand="BETJDB"] {
+    --pending-bg: #272626;
+    --pending-header: #000000;
+    --pending-accent: #fffd00;
+    --pending-soft: rgba(255,170,170,.14);
+    --pending-total: rgba(255,170,170,.09);
+}
+
+#live-pending .pending-brand-card[data-brand="BN88"] {
+    --pending-bg: #18291c;
+    --pending-header: #37613d;
+    --pending-accent: #a9ed9b;
+    --pending-soft: rgba(169,237,155,.14);
+    --pending-total: rgba(169,237,155,.09);
+}
+
+#live-pending .pending-brand-card[data-brand="BDVEGAS"] {
+    --pending-bg: #201a32;
+    --pending-header: #51417e;
+    --pending-accent: #c5b3ff;
+    --pending-soft: rgba(197,179,255,.14);
+    --pending-total: rgba(197,179,255,.09);
+}
+
+#live-pending .pending-brand-card[data-brand="CPC88"] {
+    --pending-bg: #10272d;
+    --pending-header: #17616d;
+    --pending-accent: #79e4ec;
+    --pending-soft: rgba(121,228,236,.14);
+    --pending-total: rgba(121,228,236,.09);
+}
+
+#live-pending .pending-brand-card[data-brand="DESHI777"] {
+    --pending-bg: #2a200f;
+    --pending-header: #80551b;
+    --pending-accent: #ffd47d;
+    --pending-soft: rgba(255,212,125,.14);
+    --pending-total: rgba(255,212,125,.09);
+}
+
+/* CARD HEADING */
+
+#live-pending .pending-table-heading {
+    min-height: 59px;
+    padding: 10px 14px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    background:
+        linear-gradient(110deg,var(--pending-header),rgba(0,0,0,.12));
+    border-bottom: 1px solid rgba(255,255,255,.13);
+}
+
+#live-pending .pending-heading-left {
+    min-width: 0;
+    display: flex;
+    align-items: center;
+    gap: 11px;
+}
+
+#live-pending .pending-heading-icon {
+    width: 35px;
+    height: 35px;
+    flex-shrink: 0;
+    display: grid;
+    place-items: center;
+    border: 1px solid rgba(255,255,255,.22);
+    border-radius: 10px;
+    background: rgba(255,255,255,.10);
+    color: var(--pending-accent);
+    font-size: 15px;
+}
+
+#live-pending .pending-heading-left h2 {
+    margin: 0;
+    color: #fff;
+    font-size: 16px;
+    font-weight: 1000;
+    letter-spacing: .7px;
+    overflow-wrap: anywhere;
+}
+
+#live-pending .pending-heading-left p {
+    margin: 3px 0 0;
+    color: rgba(255,255,255,.68);
+    font-size: 10px;
+    font-weight: 600;
+}
+
+#live-pending .pending-total-badge {
+    flex-shrink: 0;
+    padding: 7px 11px;
+    border: 1px solid var(--pending-accent);
+    border-radius: 8px;
+    background: var(--pending-soft);
+    color: var(--pending-accent);
+    font-size: 11px;
+    font-weight: 1000;
+    white-space: nowrap;
+}
+
+/* TABLE SCROLL */
+
+#live-pending .pending-table-scroll {
+    width: 100%;
+    overflow-x: auto;
+    scrollbar-width: thin;
+    scrollbar-color: var(--pending-accent) #101827;
+}
+
+#live-pending .pending-table-scroll::-webkit-scrollbar {
+    height: 7px;
+}
+
+#live-pending .pending-table-scroll::-webkit-scrollbar-thumb {
+    border-radius: 10px;
+    background: var(--pending-accent);
+}
+
+#live-pending .pending-table {
+    width: 100%;
+    min-width: 680px;
+    border-collapse: collapse;
+    table-layout: auto;
+    color: var(--pending-text);
+    font-size: 12px;
+}
+
+#live-pending .pending-table th {
+    padding: 11px 7px;
+    background: rgba(0,0,0,.19);
+    color: var(--pending-accent);
+    border: 1px solid rgba(255,255,255,.10);
+    text-align: center;
+    font-size: 11px;
+    font-weight: 1000;
+    line-height: 1.4;
+    white-space: normal;
+}
+
+#live-pending .pending-table td {
+    padding: 9px 7px;
+    border: 1px solid rgba(255,255,255,.075);
+    text-align: center;
+    font-size: 12px;
+    font-weight: 750;
+    line-height: 1.4;
+}
+
+#live-pending .pending-table th:first-child,
+#live-pending .pending-table td:first-child {
+    text-align: left;
+    padding-left: 12px;
+    font-weight: 950;
+    white-space: nowrap;
+}
+
+#live-pending .pending-table tbody tr:nth-child(even) {
+    background: var(--pending-row);
+}
+
+#live-pending .pending-table tbody tr:hover {
+    background: var(--pending-soft);
+}
+
+/* TOTAL ROW */
+
+#live-pending .pending-table .pending-grand-total-row {
+    background: var(--pending-total);
+}
+
+#live-pending .pending-table .pending-grand-total-row td {
+    color: var(--pending-accent);
+    font-weight: 1000;
+    border-top: 2px solid var(--pending-accent);
+}
+
+/* TOTAL PENDING CELL */
+
+#live-pending .pending-total-cell {
+    color: #fff;
+    font-size: 13px !important;
+    font-weight: 1000 !important;
+}
+
+/* COUNT BUTTON */
+
+#live-pending .pending-count-btn {
+    min-width: 34px;
+    min-height: 27px;
+    padding: 4px 8px;
+    border: 1px solid transparent;
+    border-radius: 7px;
+    background: var(--pending-soft);
+    color: #fff;
+    font-size: 12px;
+    font-weight: 1000;
+    cursor: pointer;
+    transition: .17s ease;
+}
+
+#live-pending .pending-count-btn.has-count:hover {
+    border-color: var(--pending-accent);
+    background: var(--pending-accent);
+    color: #101827;
+    transform: translateY(-1px);
+    box-shadow: 0 3px 10px rgba(0,0,0,.22);
+}
+
+#live-pending .pending-count-btn:active {
+    transform: scale(.95);
+}
+
+#live-pending .pending-count-btn.zero-count,
+#live-pending .pending-count-btn:disabled {
+    opacity: .48;
+    cursor: default;
+}
+
+/* LOADING / ERROR */
+
+#live-pending .pending-loading,
+#live-pending .pending-error {
+    padding: 35px 15px;
+    text-align: center;
+    color: var(--pending-muted);
+    font-size: 14px;
+    font-weight: 700;
+}
+
+#live-pending .pending-loading i {
+    margin-right: 8px;
+    color: #83b7ff;
+}
+
+#live-pending .pending-error {
+    color: #ff9292;
+}
+
+#live-pending .pending-error h3 {
+    margin: 12px 0 6px;
+    color: #fff;
+}
+
+#live-pending .pending-error p {
+    overflow-wrap: anywhere;
+}
+
+#live-pending .pending-retry-btn {
+    padding: 8px 13px;
+    border: 1px solid #5889c7;
+    border-radius: 7px;
+    background: #244b80;
+    color: #fff;
+    font-weight: 800;
+    cursor: pointer;
+}
+
+/* =====================================================
+   REFERENCE POPUP
+   ===================================================== */
+
+#live-pending .pending-modal {
+    position: fixed;
+    inset: 0;
+    z-index: 999999;
+    display: none;
+    align-items: center;
+    justify-content: center;
+    padding: 18px;
+}
+
+#live-pending .pending-modal.active {
+    display: flex;
+}
+
+#live-pending .pending-modal-backdrop {
+    position: absolute;
+    inset: 0;
+    background: rgba(3,8,18,.82);
+    backdrop-filter: blur(7px);
+}
+
+#live-pending .pending-modal-box {
+    position: relative;
+    z-index: 1;
+    width: min(570px,100%);
+    max-height: 86vh;
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+    border: 1px solid rgba(117,165,235,.5);
+    border-radius: 15px;
+    background: #111d32;
+    color: #fff;
+    box-shadow: 0 25px 80px rgba(0,0,0,.58);
+    animation: pendingModalIn .2s ease;
+}
+
+@keyframes pendingModalIn {
+    from {
+        opacity: 0;
+        transform: translateY(12px) scale(.985);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0) scale(1);
+    }
+}
+
+#live-pending .pending-modal-header {
+    padding: 16px 18px;
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 12px;
+    background: linear-gradient(115deg,#1b4578,#142b4c);
+    border-bottom: 1px solid rgba(255,255,255,.12);
+}
+
+#live-pending .pending-modal-eyebrow {
+    color: #a8caff;
+    font-size: 9px;
+    font-weight: 1000;
+    letter-spacing: 1.5px;
+}
+
+#live-pending .pending-modal-heading h3 {
+    margin: 5px 0 3px;
+    color: #fff;
+    font-size: 18px;
+    font-weight: 1000;
+}
+
+#live-pending .pending-modal-heading p {
+    margin: 0;
+    color: #c1d1e8;
+    font-size: 11px;
+    font-weight: 650;
+    overflow-wrap: anywhere;
+}
+
+#live-pending .pending-modal-close {
+    width: 32px;
+    height: 32px;
+    flex-shrink: 0;
+    display: grid;
+    place-items: center;
+    border: 1px solid rgba(255,255,255,.18);
+    border-radius: 8px;
+    background: rgba(255,255,255,.10);
+    color: #fff;
+    font-size: 17px;
+    cursor: pointer;
+}
+
+#live-pending .pending-modal-close:hover {
+    background: #c94450;
+}
+
+/* POPUP TOOLBAR */
+
+#live-pending .pending-modal-toolbar {
+    min-height: 46px;
+    padding: 8px 15px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+    border-bottom: 1px solid rgba(255,255,255,.09);
+    background: #15243b;
+}
+
+#live-pending .pending-modal-count {
+    color: #c2d3eb;
+    font-size: 12px;
+    font-weight: 900;
+}
+
+#live-pending .pending-copy-all-btn {
+    padding: 7px 11px;
+    display: inline-flex;
+    align-items: center;
+    gap: 7px;
+    border: 1px solid #4f86c7;
+    border-radius: 7px;
+    background: #244b7c;
+    color: #fff;
+    font-size: 11px;
+    font-weight: 900;
+    cursor: pointer;
+}
+
+#live-pending .pending-copy-all-btn:hover {
+    background: #3269a7;
+}
+
+#live-pending .pending-copy-all-btn:disabled {
+    opacity: .4;
+    cursor: not-allowed;
+}
+
+/* REFERENCE LIST */
+
+#live-pending .pending-modal-reference-list {
+    min-height: 100px;
+    padding: 12px;
+    overflow-y: auto;
+    overscroll-behavior: contain;
+}
+
+#live-pending .pending-reference-items {
+    display: flex;
+    flex-direction: column;
+    gap: 7px;
+}
+
+#live-pending .pending-reference-item {
+    min-height: 38px;
+    padding: 7px 9px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    border: 1px solid rgba(255,255,255,.09);
+    border-radius: 8px;
+    background: rgba(255,255,255,.045);
+    transition: .15s ease;
+}
+
+#live-pending .pending-reference-item:hover {
+    border-color: rgba(119,174,245,.45);
+    background: rgba(81,133,199,.13);
+}
+
+#live-pending .pending-reference-number {
+    width: 27px;
+    flex-shrink: 0;
+    color: #89baff;
+    font-size: 11px;
+    font-weight: 1000;
+    text-align: right;
+}
+
+#live-pending .pending-reference-value {
+    min-width: 0;
+    flex: 1;
+    color: #f2f6ff;
+    font-size: 12px;
+    font-weight: 800;
+    overflow-wrap: anywhere;
+    user-select: text;
+}
+
+#live-pending .pending-reference-copy {
+    width: 29px;
+    height: 28px;
+    flex-shrink: 0;
+    display: grid;
+    place-items: center;
+    border: 1px solid rgba(117,169,232,.38);
+    border-radius: 6px;
+    background: #203f67;
+    color: #d9eaff;
+    cursor: pointer;
+}
+
+#live-pending .pending-reference-copy:hover {
+    background: #3268a5;
+    color: #fff;
+}
+
+#live-pending .pending-modal-loading,
+#live-pending .pending-no-reference,
+#live-pending .pending-reference-error {
+    min-height: 120px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 9px;
+    color: #aebed5;
+    font-size: 12px;
+    font-weight: 750;
+    text-align: center;
+}
+
+#live-pending .pending-no-reference i {
+    color: #91b5e8;
+    font-size: 25px;
+}
+
+#live-pending .pending-no-reference strong {
+    color: #e8effa;
+    font-size: 14px;
+}
+
+#live-pending .pending-no-reference span {
+    color: #9eacc2;
+    font-size: 11px;
+}
+
+#live-pending .pending-reference-error {
+    color: #ff9292;
+    overflow-wrap: anywhere;
+}
+
+/* BODY LOCK */
+
+body.pending-modal-open {
+    overflow: hidden;
+}
+
+/* COPY CAPTURE */
+
+#live-pending .pending-table-card.pending-capturing {
+    width: 100%;
+    min-width: 0;
+    border-radius: 0;
+    box-shadow: none;
+}
+
+#live-pending .pending-table-card.pending-capturing .pending-table {
+    min-width: 100%;
+}
+
+#live-pending .pending-table-card.pending-capturing .pending-table-scroll {
+    overflow: visible;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 900px) {
+    #live-pending .pending-table {
+        min-width: 650px;
+    }
+}
+
+@media (max-width: 600px) {
+    #live-pending .live-pending-container {
+        gap: 15px;
+    }
+
+    #live-pending .pending-toolbar {
+        padding: 8px;
+    }
+
+    #live-pending .pending-toolbar-info {
+        font-size: 10px;
+        gap: 6px;
+    }
+
+    #live-pending .pending-updated {
+        width: 100%;
+        padding-left: 15px;
+        font-size: 9px;
+    }
+
+    #live-pending .pending-refresh-btn {
+        min-height: 30px;
+        padding: 6px 9px;
+        font-size: 10px;
+    }
+
+    #live-pending .pending-action-bar {
+        min-height: 34px;
+    }
+
+    #live-pending .pending-action-label {
+        font-size: 9px;
+    }
+
+    #live-pending .pending-copy-picture {
+        min-height: 29px;
+        padding: 5px 9px;
+        font-size: 10px;
+    }
+
+    #live-pending .pending-table-heading {
+        min-height: 52px;
+        padding: 8px 10px;
+    }
+
+    #live-pending .pending-heading-icon {
+        width: 30px;
+        height: 30px;
+        font-size: 13px;
+    }
+
+    #live-pending .pending-heading-left h2 {
+        font-size: 13px;
+    }
+
+    #live-pending .pending-heading-left p {
+        font-size: 9px;
+    }
+
+    #live-pending .pending-total-badge {
+        padding: 6px 7px;
+        font-size: 9px;
+    }
+
+    #live-pending .pending-modal {
+        padding: 9px;
+    }
+
+    #live-pending .pending-modal-box {
+        max-height: 91vh;
+    }
+
+    #live-pending .pending-modal-header {
+        padding: 13px;
+    }
+
+    #live-pending .pending-modal-heading h3 {
+        font-size: 16px;
+    }
+
+    #live-pending .pending-modal-reference-list {
+        padding: 9px;
+    }
+}

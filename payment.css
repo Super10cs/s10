@@ -1,0 +1,1136 @@
+/*******************************************************
+ * SUPER10 ZENTRIX
+ * PAYMENT PAGE CSS
+ * CLEAN VERSION - DUPLICATES REMOVED
+ *******************************************************/
+
+
+/* =====================================================
+   01. BRAND THEME COLORS
+   এখানে প্রতিটি Brand-এর মূল রং পরিবর্তন করবে।
+===================================================== */
+
+/* ALL BRAND / S10 */
+body[data-brand="S10"],
+body[data-brand="ALL BRAND"] {
+    --theme-main: #182c68;
+    --theme-light: #344e9a;
+    --theme-dark: #080d25;
+    --theme-border: #c5d5f5;
+}
+
+/* DARAZPLAY */
+body[data-brand="DARAZPLAY"] {
+    --theme-main: #285d1b;
+    --theme-light: #438c2e;
+    --theme-dark: #0b1d08;
+    --theme-border: #a8d69a;
+}
+
+/* KV8 */
+body[data-brand="KV8"] {
+    --theme-main: #633313;
+    --theme-light: #a05b28;
+    --theme-dark: #1e0d05;
+    --theme-border: #e5b95c;
+}
+
+/* HEYBAJI */
+body[data-brand="HEYBAJI"] {
+    --theme-main: #18334b;
+    --theme-light: #345d7b;
+    --theme-dark: #07121e;
+    --theme-border: #8fc5d9;
+}
+
+/* JEETBANGLA */
+body[data-brand="JEETBANGLA"] {
+    --theme-main: #343b46;
+    --theme-light: #596473;
+    --theme-dark: #11151b;
+    --theme-border: #c3c8d0;
+}
+
+/* JEETWAY */
+body[data-brand="JEETWAY"] {
+    --theme-main: #40251d;
+    --theme-light: #78503c;
+    --theme-dark: #100806;
+    --theme-border: #d4af37;
+}
+
+/* SUPERBAJI */
+body[data-brand="SUPERBAJI"] {
+    --theme-main: #28517c;
+    --theme-light: #477eaf;
+    --theme-dark: #091a2c;
+    --theme-border: #a9c9ed;
+}
+
+/* SBJ66 */
+body[data-brand="SBJ66"] {
+    --theme-main: #14666a;
+    --theme-light: #26999a;
+    --theme-dark: #061b1c;
+    --theme-border: #8fe4d7;
+}
+
+/* BETJDB */
+body[data-brand="BETJDB"] {
+    --theme-main: #414137;
+    --theme-light: #686851;
+    --theme-dark: #11110e;
+    --theme-border: #d4af37;
+}
+
+/* BN88 */
+body[data-brand="BN88"] {
+    --theme-main: #176b35;
+    --theme-light: #329b54;
+    --theme-dark: #061b0d;
+    --theme-border: #b5e7a5;
+}
+
+/* BDVEGAS */
+body[data-brand="BDVEGAS"] {
+    --theme-main: #50205e;
+    --theme-light: #813b91;
+    --theme-dark: #17081d;
+    --theme-border: #e1a5ef;
+}
+
+/* CPC88 */
+body[data-brand="CPC88"] {
+    --theme-main: #12454b;
+    --theme-light: #26747a;
+    --theme-dark: #061416;
+    --theme-border: #85d6d4;
+}
+
+/* DESHI777 */
+body[data-brand="DESHI777"] {
+    --theme-main: #704016;
+    --theme-light: #a66b2b;
+    --theme-dark: #1d0d03;
+    --theme-border: #f1cb72;
+}
+
+
+/* =====================================================
+   02. MAIN DASHBOARD
+   পুরো Payment Page-এর মূল লেখা ও অবস্থান।
+===================================================== */
+
+.payment-dashboard {
+    width: 100%;
+    margin-top: 22px;
+    color: #26344f;
+}
+
+
+/* =====================================================
+   03. BRAND SELECTION PANEL
+   Brand selection-এর সাদা/নীল background ও border।
+===================================================== */
+
+.payment-brand-panel {
+    padding: 22px;
+    background: linear-gradient(135deg, #ffffff, #edf3ff);
+    border: 1px solid #cbd8f3;
+    border-radius: 17px;
+    box-shadow: 0 6px 22px rgba(43, 76, 145, .10);
+}
+
+.payment-panel-heading {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 15px;
+    margin-bottom: 18px;
+}
+
+.payment-eyebrow {
+    display: block;
+    color: #315da5;
+    font-size: 20px;
+    font-weight: 800;
+    letter-spacing: 1.7px;
+    margin-bottom: 5px;
+}
+
+.payment-panel-heading h2,
+.payment-reference-heading h2 {
+    margin: 0;
+    color: #222b40;
+    font-size: 20px;
+    font-weight: 850;
+}
+
+.payment-brand-count {
+    padding: 7px 12px;
+    background: #e5edff;
+    color: #254a91;
+    border-radius: 20px;
+    font-size: 20px;
+    font-weight: 800;
+    letter-spacing: .7px;
+}
+
+
+/* =====================================================
+   04. BRAND BUTTONS
+   প্রতিটি Brand button-এর background আসে
+   JavaScript-এর brand.color থেকে।
+===================================================== */
+
+.payment-brand-grid {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 8px;
+}
+
+.payment-brand-button {
+    min-width: 0;
+    min-height: 62px;
+    padding: 7px 8px;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 5px;
+
+    background: var(--brand-color, #182c68);
+    color: #ffffff;
+
+    border: 1px solid rgba(255,255,255,.18);
+    border-radius: 9px;
+
+    cursor: pointer;
+    position: relative;
+    overflow: hidden;
+    transition: all .25s ease;
+}
+
+.payment-brand-button img {
+    display: block;
+    width: 100%;
+    max-width: 120px;
+    height: 23px;
+    object-fit: contain;
+    background: transparent;
+}
+
+.payment-logo-bg,
+.payment-all-brand-logo {
+    width: 112px;
+    height: 32px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    background: transparent;
+    border: none;
+    padding: 0;
+    box-shadow: none;
+    flex-shrink: 0;
+}
+
+.payment-logo-bg img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+}
+
+.payment-all-brand-logo {
+    gap: 7px;
+    color: #ffffff;
+    font-size: 17px;
+}
+
+.payment-all-brand-logo b {
+    font-size: 13px;
+    letter-spacing: 1.5px;
+}
+
+.payment-brand-name {
+    color: #ffffff;
+    font-size: 9px;
+    font-weight: 850;
+    letter-spacing: .4px;
+    text-align: center;
+}
+
+.payment-brand-button:hover {
+    filter: brightness(1.2);
+    transform: translateY(-2px);
+    box-shadow: 0 5px 14px rgba(0,0,0,.3);
+}
+
+/* Active Brand-এর border ও highlight */
+.payment-brand-button.active {
+    border: 2px solid #d7e5ff;
+    box-shadow:
+        0 0 0 2px rgba(197,213,245,.25),
+        0 0 15px rgba(80,120,200,.45);
+}
+
+
+/* =====================================================
+   05. STATUS BAR
+   Selected Brand ও Updated time-এর bar।
+   Brand অনুযায়ী background পরিবর্তন হবে।
+===================================================== */
+
+.payment-status-bar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 12px;
+
+    padding: 13px 17px;
+    margin: 17px 0;
+
+    border-radius: 11px;
+    background: linear-gradient(
+        110deg,
+        var(--theme-dark),
+        var(--theme-main),
+        var(--theme-light)
+    );
+
+    border-left: 4px solid var(--theme-border);
+    box-shadow: 0 5px 15px rgba(0,0,0,.15);
+    color: #ffffff;
+}
+
+.payment-current-brand {
+    display: flex;
+    align-items: center;
+    gap: 9px;
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: .6px;
+}
+
+.payment-current-brand strong {
+    color: var(--theme-border);
+    font-size: 12px;
+}
+
+.payment-status-dot {
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    background: #55d68a;
+    box-shadow: 0 0 8px #55d68a;
+}
+
+.payment-updated {
+    color: #dce5f5;
+    font-size: 10px;
+}
+
+
+/* =====================================================
+   06. LOADING & ERROR
+===================================================== */
+
+.payment-loading {
+    min-height: 160px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+
+    color: #6d7482;
+    font-size: 13px;
+    font-weight: 700;
+}
+
+.payment-spinner {
+    width: 23px;
+    height: 23px;
+    border: 3px solid #dce5f5;
+    border-top-color: var(--theme-main);
+    border-radius: 50%;
+    animation: paymentSpin .8s linear infinite;
+}
+
+@keyframes paymentSpin {
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+.payment-error {
+    padding: 17px;
+    margin: 15px 0;
+    border: 1px solid #f0b6b6;
+    border-radius: 10px;
+    background: #fff0f0;
+    color: #a52b2b;
+    font-size: 13px;
+    font-weight: 700;
+}
+
+.payment-loading[hidden],
+.payment-content[hidden],
+.payment-error[hidden] {
+    display: none !important;
+}
+
+
+/* =====================================================
+   07. SUMMARY CARDS
+   Video ও Refund-এর main card background।
+===================================================== */
+
+.payment-summary-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 17px;
+}
+
+.payment-data-card {
+    min-width: 0;
+    padding: 19px;
+
+    background: linear-gradient(145deg, #ffffff, #f1f5ff);
+    border: 1px solid #d5def3;
+    border-radius: 15px;
+    box-shadow: 0 7px 22px rgba(40, 70, 130, .10);
+}
+
+
+/* =====================================================
+   08. VIDEO & REFUND CARD HEADING
+   Video = Red
+   Refund = Purple
+===================================================== */
+
+.payment-card-heading {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding-bottom: 15px;
+}
+
+.video-card .payment-card-heading {
+    border-bottom: 2px solid #ffc7c7;
+}
+
+.refund-card .payment-card-heading {
+    border-bottom: 2px solid #dec5ff;
+}
+
+.payment-card-icon {
+    width: 42px;
+    height: 42px;
+    flex-shrink: 0;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    border-radius: 12px;
+    font-size: 17px;
+}
+
+/* Video icon - Red */
+.video-icon {
+    color: #d62828;
+    background: linear-gradient(135deg, #ffe0df, #ffb6a9);
+}
+
+/* Refund icon - Purple */
+.refund-icon {
+    color: #8428c5;
+    background: linear-gradient(135deg, #f0dcff, #d8b5ff);
+}
+
+.payment-card-label {
+    color: #71809a;
+    font-size: 9px;
+    font-weight: 800;
+    letter-spacing: 1.2px;
+}
+
+.payment-card-heading h3 {
+    margin: 4px 0 0;
+    font-size: 15px;
+    font-weight: 900;
+}
+
+.video-card .payment-card-heading h3 {
+    color: #c62828;
+}
+
+.refund-card .payment-card-heading h3 {
+    color: #7826b5;
+}
+
+
+/* =====================================================
+   09. BRAND NAME - RIGHT SIDE
+   Card heading-এর ডান পাশে Brand name।
+===================================================== */
+
+.payment-heading-brand {
+    margin-left: auto;
+    min-width: 150px;
+    min-height: 48px;
+    padding: 13px 20px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    background: linear-gradient(
+        135deg,
+        var(--theme-main),
+        var(--theme-light)
+    );
+
+    color: #ffffff;
+    border: 2px solid var(--theme-border);
+    border-radius: 10px;
+
+    font-size: 18px;
+    font-weight: 900;
+    text-align: center;
+    white-space: nowrap;
+
+    box-shadow: 0 4px 14px rgba(0,0,0,.15);
+}
+
+
+/* =====================================================
+   10. TOTAL CASES BOX
+   Video Total = Red
+   Refund Total = Purple
+===================================================== */
+
+.payment-total-box {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    margin: 15px 0;
+    padding: 13px 15px;
+    border-radius: 10px;
+}
+
+.payment-total-box span {
+    color: #687080;
+    font-size: 20px;
+    font-weight: 700;
+}
+
+/* Video Total */
+.video-card .payment-total-box {
+    background: linear-gradient(110deg, #fff0ee, #ffe0d9);
+    border: 1px solid #ffc2b8;
+}
+
+.video-card .payment-total-box strong {
+    color: #d52d32;
+}
+
+/* Refund Total */
+.refund-card .payment-total-box {
+    background: linear-gradient(110deg, #f8edff, #ebdcff);
+    border: 1px solid #d9baff;
+}
+
+.refund-card .payment-total-box strong {
+    color: #852fc0;
+}
+
+.payment-total-box strong {
+    font-size: 25px;
+    font-weight: 900;
+    font-variant-numeric: tabular-nums;
+}
+
+
+/* =====================================================
+   11. SUMMARY TABLE COMMON STYLE
+   Table-এর font size, spacing ও general layout।
+===================================================== */
+
+.payment-table-wrap {
+    width: 100%;
+    overflow-x: auto;
+    border-radius: 10px;
+}
+
+.payment-summary-table {
+    width: 100%;
+    border-collapse: separate;
+    border-spacing: 0;
+    font-size: 22px;
+}
+
+.payment-summary-table th,
+.payment-summary-table td {
+    padding: 16px 14px;
+    text-align: left;
+    line-height: 1.5;
+}
+
+.payment-summary-table thead th {
+    color: #ffffff;
+    font-size: 21px;
+    font-weight: 900;
+    letter-spacing: .5px;
+    padding: 13px;
+    border: none;
+}
+
+.payment-summary-table thead th:last-child {
+    text-align: center;
+}
+
+.payment-summary-table tbody td {
+    font-size: 22px;
+    font-weight: 800;
+}
+
+.payment-summary-table tbody td:first-child {
+    font-size: 22px;
+    font-weight: 800;
+}
+
+.payment-summary-table .payment-count-cell {
+    width: 75px;
+    text-align: center;
+    font-size: 25px;
+    font-weight: 900;
+    font-variant-numeric: tabular-nums;
+}
+
+.payment-summary-table tfoot th {
+    padding: 15px 13px;
+    font-size: 24px;
+    font-weight: 900;
+}
+
+.payment-summary-table tfoot th:last-child {
+    text-align: center;
+}
+
+
+/* =====================================================
+   12. VIDEO TABLE - RED COLOR
+   Video table-এর header, row ও total color।
+===================================================== */
+
+.video-card .payment-table-wrap {
+    border: 1px solid #ffb8b8;
+}
+
+.video-card .payment-summary-table {
+    background: #fff7f6;
+}
+
+.video-card .payment-summary-table thead th {
+    background: linear-gradient(110deg, #8f1425, #e93645, #ff7659);
+}
+
+.video-card .payment-summary-table tbody tr:nth-child(odd) {
+    background: #fff1ef;
+}
+
+.video-card .payment-summary-table tbody tr:nth-child(even) {
+    background: #ffe3df;
+}
+
+.video-card .payment-summary-table tbody tr:hover {
+    background: #ffc9c1;
+}
+
+.video-card .payment-summary-table tbody td {
+    color: #74232a;
+    border-bottom: 1px solid #ffd0ca;
+}
+
+.video-card .payment-summary-table tbody td:first-child {
+    color: #98212d;
+}
+
+.video-card .payment-summary-table .payment-count-cell {
+    color: #d21f38;
+}
+
+.video-card .payment-summary-table tfoot th {
+    background: linear-gradient(110deg, #a8192d, #e93645);
+    color: #ffffff;
+    border-top: 2px solid #ffaaa1;
+}
+
+
+/* =====================================================
+   13. REFUND TABLE - PURPLE COLOR
+   Refund table-এর header, row ও total color।
+===================================================== */
+
+.refund-card .payment-table-wrap {
+    border: 1px solid #d7b5ff;
+}
+
+.refund-card .payment-summary-table {
+    background: #fbf7ff;
+}
+
+.refund-card .payment-summary-table thead th {
+    background: linear-gradient(110deg, #482078, #873bc0, #c05bdf);
+}
+
+.refund-card .payment-summary-table tbody tr:nth-child(odd) {
+    background: #f8efff;
+}
+
+.refund-card .payment-summary-table tbody tr:nth-child(even) {
+    background: #ecddff;
+}
+
+.refund-card .payment-summary-table tbody tr:hover {
+    background: #dcc0ff;
+}
+
+.refund-card .payment-summary-table tbody td {
+    color: #51246f;
+    border-bottom: 1px solid #e0caff;
+}
+
+.refund-card .payment-summary-table tbody td:first-child {
+    color: #642b94;
+}
+
+.refund-card .payment-summary-table .payment-count-cell {
+    color: #8b2ac3;
+}
+
+.refund-card .payment-summary-table tfoot th {
+    background: linear-gradient(110deg, #59258b, #9b43c7);
+    color: #ffffff;
+    border-top: 2px solid #d9a8ff;
+}
+
+
+/* =====================================================
+   14. REFERENCE SECTION HEADING
+===================================================== */
+
+.payment-reference-heading {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    margin: 27px 0 15px;
+}
+
+.payment-reference-heading h2 {
+    color: var(--theme-main);
+    font-weight: 900;
+}
+
+.payment-reference-brand {
+    padding: 7px 12px;
+    border: 1px solid var(--theme-border);
+    border-radius: 20px;
+
+    background: #edf3ff;
+    color: var(--theme-main);
+
+    font-size: 10px;
+    font-weight: 900;
+}
+
+
+/* =====================================================
+   15. REFERENCE CARDS
+===================================================== */
+
+.payment-reference-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 17px;
+}
+
+.payment-reference-card {
+    min-width: 0;
+    padding: 18px;
+
+    background: linear-gradient(145deg, #ffffff, #f5f0ff);
+    border: 1px solid #ded2f5;
+    border-radius: 15px;
+    box-shadow: 0 7px 22px rgba(90, 55, 145, .10);
+}
+
+/* Video Reference Card - Red */
+.payment-reference-card:has(.video-number) {
+    border-color: #ffc2bb;
+}
+
+/* Refund Reference Card - Purple */
+.payment-reference-card:has(.refund-number) {
+    border-color: #dec4ff;
+}
+
+.payment-reference-title {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+
+    padding-bottom: 13px;
+    border-bottom: 1px solid #eee8f5;
+}
+
+.payment-reference-title > div {
+    display: flex;
+    align-items: center;
+    gap: 9px;
+    min-width: 0;
+}
+
+.payment-reference-title h3 {
+    margin: 0;
+    color: #273044;
+    font-size: 13px;
+    font-weight: 900;
+}
+
+.payment-reference-number {
+    width: 28px;
+    height: 28px;
+    flex-shrink: 0;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    border-radius: 8px;
+    font-size: 10px;
+    font-weight: 900;
+}
+
+/* Video number - Red */
+.video-number {
+    color: #2366a8;
+    background: #e8f2ff;
+}
+
+/* Refund number - Purple */
+.refund-number {
+    color: #8428c5;
+    background: #f0dcff;
+}
+
+
+/* =====================================================
+   16. COPY BUTTON
+   Copy IDs button-এর color Brand অনুযায়ী পরিবর্তন হবে।
+===================================================== */
+
+.payment-copy-button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 7px;
+
+    padding: 8px 12px;
+    flex-shrink: 0;
+
+    border: 1px solid var(--theme-border);
+    border-radius: 8px;
+
+    background: linear-gradient(
+        110deg,
+        var(--theme-dark),
+        var(--theme-main)
+    );
+
+    color: #ffffff;
+    font-size: 10px;
+    font-weight: 800;
+
+    cursor: pointer;
+    transition: .2s ease;
+}
+
+.payment-copy-button:hover {
+    filter: brightness(1.25);
+    transform: translateY(-2px);
+}
+
+.payment-copy-button.copied {
+    background: #187a49;
+    border-color: #187a49;
+}
+
+
+/* =====================================================
+   17. REFERENCE COUNT
+===================================================== */
+
+.payment-reference-count {
+    padding: 12px 0;
+    color: #788091;
+    font-size: 11px;
+    font-weight: 700;
+}
+
+.payment-reference-count strong {
+    color: var(--theme-main);
+    font-size: 14px;
+    margin-left: 4px;
+}
+
+
+/* =====================================================
+   18. REFERENCE ID LIST
+   Video Reference = Red
+   Refund Reference = Purple
+===================================================== */
+
+.payment-reference-list {
+    max-height: none;
+    overflow: visible;
+    display: block;
+
+    padding: 13px;
+    background: #f2f5ff;
+    border: 1px solid #cbd7f2;
+    border-radius: 10px;
+    line-height: 2.2;
+}
+
+.payment-reference-item {
+    display: inline-block;
+    margin: 3px 2px;
+    padding: 4px 8px;
+
+    background: #eaf0ff;
+    border: 1px solid #c6d5ff;
+    border-radius: 5px;
+}
+
+.payment-reference-index {
+    display: none;
+}
+
+.payment-reference-id {
+    display: inline;
+    overflow-wrap: anywhere;
+
+    color: #254a91;
+    font-family: Consolas, "Courier New", monospace;
+    font-size: 12px;
+    font-weight: 800;
+
+    user-select: text;
+}
+
+.payment-reference-id::after {
+    content: "";
+}
+
+/* Video Reference ID - Red */
+.payment-reference-card:has(.video-number) .payment-reference-list {
+    background: #fff5f3;
+    border-color: #ffc7c0;
+}
+
+.payment-reference-card:has(.video-number) .payment-reference-item {
+    background: #ffe5e1;
+    border-color: #ffbdb4;
+}
+
+.payment-reference-card:has(.video-number) .payment-reference-id {
+    color: #b92331;
+}
+
+/* Refund Reference ID - Purple */
+.payment-reference-card:has(.refund-number) .payment-reference-list {
+    background: #faf4ff;
+    border-color: #dec4ff;
+}
+
+.payment-reference-card:has(.refund-number) .payment-reference-item {
+    background: #f0e3ff;
+    border-color: #d9baff;
+}
+
+.payment-reference-card:has(.refund-number) .payment-reference-id {
+    color: #7628a9;
+}
+
+
+/* =====================================================
+   19. EMPTY REFERENCE
+===================================================== */
+
+.payment-empty-reference {
+    min-height: 100px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 9px;
+
+    color: #9aa0aa;
+    font-size: 11px;
+    font-weight: 700;
+}
+
+.payment-empty-reference i {
+    font-size: 24px;
+}
+
+
+/* =====================================================
+   20. SCROLLBAR
+===================================================== */
+
+.payment-reference-list::-webkit-scrollbar,
+.payment-table-wrap::-webkit-scrollbar {
+    width: 5px;
+    height: 5px;
+}
+
+.payment-reference-list::-webkit-scrollbar-thumb,
+.payment-table-wrap::-webkit-scrollbar-thumb {
+    background: #b8c8e5;
+    border-radius: 10px;
+}
+
+
+/* =====================================================
+   21. TABLET RESPONSIVE
+===================================================== */
+
+@media (max-width: 1000px) {
+
+    .payment-brand-grid {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+
+    .payment-summary-grid,
+    .payment-reference-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+
+/* =====================================================
+   22. MOBILE RESPONSIVE
+===================================================== */
+
+@media (max-width: 600px) {
+
+    .payment-dashboard {
+        margin-top: 15px;
+    }
+
+    .payment-brand-panel {
+        padding: 14px;
+    }
+
+    .payment-brand-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 7px;
+    }
+
+    .payment-brand-button {
+        min-height: 55px;
+        padding: 6px;
+        gap: 5px;
+    }
+
+    .payment-brand-button img {
+        max-width: 100px;
+        height: 21px;
+    }
+
+    .payment-logo-bg,
+    .payment-all-brand-logo {
+        width: 85px;
+        height: 27px;
+    }
+
+    .payment-brand-name {
+        font-size: 9px;
+    }
+
+    .payment-status-bar {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .payment-data-card,
+    .payment-reference-card {
+        padding: 13px;
+    }
+
+    .payment-reference-heading {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .payment-heading-brand {
+        min-width: 0;
+        min-height: 32px;
+        padding: 6px 8px;
+        font-size: 11px;
+        letter-spacing: 0;
+    }
+
+    .payment-reference-title h3 {
+        font-size: 11px;
+    }
+
+    .payment-copy-button {
+        padding: 8px 9px;
+        font-size: 9px;
+    }
+
+    .payment-summary-table {
+        font-size: 17px;
+    }
+
+    .payment-summary-table th,
+    .payment-summary-table td {
+        padding: 10px 8px;
+    }
+
+    .payment-summary-table thead th {
+        font-size: 16px;
+    }
+
+    .payment-summary-table tbody td,
+    .payment-summary-table tbody td:first-child {
+        font-size: 17px;
+    }
+
+    .payment-summary-table .payment-count-cell {
+        font-size: 20px;
+    }
+
+    .payment-summary-table tfoot th {
+        font-size: 18px;
+    }
+
+    .payment-reference-item {
+        margin: 2px 1px;
+        padding: 3px 6px;
+    }
+
+    .payment-reference-id {
+        font-size: 11px;
+    }
+}

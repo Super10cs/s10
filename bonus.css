@@ -1,0 +1,879 @@
+/* =========================================
+   SUPER10 ZENTRIX - BONUS MODULE
+   Premium Light / Soft Cream + Gold
+========================================= */
+
+#bonus-summary {
+    --bonus-accent: #bd9442;
+    --bonus-accent-soft: #f3ead6;
+    --bonus-accent-dark: #8b6827;
+    --bonus-accent-light: #d4b46f;
+    --bonus-accent-rgb: 189, 148, 66;
+
+    padding: 25px;
+    color: #39352d;
+}
+
+.bonus-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 25px;
+}
+
+.bonus-header h2 {
+    margin: 0;
+    font-size: 25px;
+    font-weight: 800;
+    letter-spacing: 1px;
+    color: #39352d;
+}
+
+.bonus-header p {
+    margin: 6px 0 0;
+    color: #8b8170;
+    font-size: 13px;
+}
+
+.bonus-status {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    padding: 9px 13px;
+    border: 1px solid #e6dcc5;
+    border-radius: 30px;
+    background: #fffdf8;
+    color: #8c713b;
+    font-size: 10px;
+    font-weight: 800;
+    letter-spacing: .7px;
+}
+
+.bonus-status-dot {
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    background: #39a66b;
+    box-shadow: 0 0 0 3px #39a66b20;
+}
+
+.bonus-brand-container {
+    padding: 22px;
+    background: #fffdf8;
+    border: 1px solid #e9e1d1;
+    border-radius: 15px;
+    box-shadow: 0 4px 18px rgba(80, 65, 35, .045);
+}
+
+.bonus-brand-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 18px;
+}
+
+.bonus-brand-heading h3 {
+    margin: 0;
+    font-size: 16px;
+    font-weight: 800;
+}
+
+.bonus-brand-heading span {
+    color: #a28b5d;
+    font-size: 10px;
+    font-weight: 800;
+    letter-spacing: .8px;
+}
+
+.bonus-brand-grid {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 12px;
+}
+
+.bonus-brand-btn {
+    min-height: 48px;
+    padding: 12px 10px;
+    border: 1px solid #e7decb;
+    border-radius: 9px;
+    background: #f8f5ed;
+    color: #62563f;
+    font-size: 12px;
+    font-weight: 800;
+    letter-spacing: .4px;
+    cursor: pointer;
+    transition: all .2s ease;
+}
+
+.bonus-brand-btn:hover {
+    border-color: var(--bonus-accent);
+    background: var(--bonus-accent-soft);
+    color: var(--bonus-accent-dark);
+    transform: translateY(-2px);
+}
+
+.bonus-brand-btn.active {
+    border-color: var(--bonus-accent);
+    background: linear-gradient(135deg, var(--bonus-accent), var(--bonus-accent-light));
+    color: #fff;
+    box-shadow: 0 4px 12px rgba(var(--bonus-accent-rgb), .22);
+}
+
+.bonus-workspace {
+    min-height: 260px;
+    margin-top: 20px;
+    padding: 35px 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    background: #fffdf8;
+    border: 1px solid #e9e1d1;
+    border-radius: 15px;
+}
+
+.bonus-empty-icon {
+    width: 62px;
+    height: 62px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 15px;
+    border-radius: 18px;
+    background: var(--bonus-accent-soft);
+    color: var(--bonus-accent);
+    font-size: 25px;
+}
+
+.bonus-workspace h3 {
+    margin: 0 0 8px;
+    color: #51452f;
+    font-size: 19px;
+    font-weight: 800;
+}
+
+.bonus-workspace p {
+    margin: 0 0 15px;
+    color: #928978;
+    font-size: 13px;
+}
+
+.bonus-coming-soon {
+    padding: 7px 12px;
+    border: 1px solid #e9dfc9;
+    border-radius: 20px;
+    background: #faf6eb;
+    color: var(--bonus-accent-dark);
+    font-size: 10px;
+    font-weight: 800;
+    letter-spacing: .6px;
+}
+
+/* Responsive */
+@media (max-width: 900px) {
+    .bonus-brand-grid {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+}
+
+@media (max-width: 600px) {
+    #bonus-summary {
+        padding: 15px;
+    }
+
+    .bonus-header {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .bonus-brand-container {
+        padding: 15px;
+    }
+
+    .bonus-brand-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 9px;
+    }
+
+    .bonus-brand-btn {
+        min-height: 44px;
+        font-size: 11px;
+    }
+
+    .bonus-brand-heading {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+}
+
+
+/* =========================================
+   BONUS CALCULATOR - DARAZPLAY
+========================================= */
+
+.bonus-calculator {
+    width: 100%;
+    text-align: left;
+}
+
+.bonus-calculator-heading,
+.bonus-message-heading,
+.bonus-total-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+}
+
+.bonus-calculator-heading {
+    margin-bottom: 22px;
+}
+
+.bonus-eyebrow {
+    color: var(--bonus-accent-dark);
+    font-size: 10px;
+    font-weight: 800;
+    letter-spacing: 1px;
+}
+
+.bonus-calculator-heading h3 {
+    margin: 5px 0;
+    color: #51452f;
+    font-size: 20px;
+    font-weight: 800;
+}
+
+.bonus-calculator-heading p,
+.bonus-message-heading p {
+    margin: 0;
+    color: #928978;
+    font-size: 12px;
+}
+
+.bonus-calculator-icon {
+    width: 52px;
+    height: 52px;
+    flex-shrink: 0;
+    display: grid;
+    place-items: center;
+    border-radius: 14px;
+    background: var(--bonus-accent-soft);
+    color: var(--bonus-accent);
+    font-size: 21px;
+}
+
+.bonus-category-list {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 14px;
+}
+
+.bonus-category-card {
+    min-width: 0;
+    padding: 17px;
+    border: 1px solid #e9e1d1;
+    border-radius: 12px;
+    background: #fffdf8;
+    transition: .2s ease;
+}
+
+.bonus-category-card.selected {
+    border-color: var(--bonus-accent);
+    background: var(--bonus-accent-soft);
+}
+
+.bonus-category-card.has-error {
+    border-color: #d98b80;
+}
+
+.bonus-category-top {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+    margin-bottom: 15px;
+}
+
+.bonus-category-check {
+    display: flex;
+    align-items: center;
+    gap: 9px;
+    cursor: pointer;
+    color: #51452f;
+    font-size: 13px;
+    font-weight: 800;
+}
+
+.bonus-category-check input {
+    position: absolute;
+    opacity: 0;
+    pointer-events: none;
+}
+
+.bonus-custom-check {
+    width: 19px;
+    height: 19px;
+    flex-shrink: 0;
+    display: grid;
+    place-items: center;
+    border: 1.5px solid var(--bonus-accent-light);
+    border-radius: 5px;
+    background: #fff;
+}
+
+.bonus-category-check input:checked + .bonus-custom-check {
+    border-color: var(--bonus-accent);
+    background: var(--bonus-accent);
+}
+
+.bonus-category-check input:checked + .bonus-custom-check::after {
+    content: "✓";
+    color: #fff;
+    font-size: 13px;
+    font-weight: 900;
+}
+
+.bonus-category-tag {
+    padding: 5px 8px;
+    border-radius: 20px;
+    background: var(--bonus-accent-soft);
+    color: var(--bonus-accent-dark);
+    font-size: 9px;
+    font-weight: 800;
+}
+
+.bonus-category-fields {
+    display: grid;
+    grid-template-columns: .85fr 1.15fr;
+    gap: 10px;
+}
+
+.bonus-field label {
+    display: block;
+    margin-bottom: 7px;
+    color: #8b8170;
+    font-size: 9px;
+    font-weight: 800;
+    letter-spacing: .5px;
+}
+
+.bonus-field input,
+.bonus-field select {
+    width: 100%;
+    min-width: 0;
+    height: 40px;
+    padding: 0 10px;
+    border: 1px solid #e7decb;
+    border-radius: 7px;
+    outline: none;
+    background: #fff;
+    color: #51452f;
+    font-size: 12px;
+}
+
+.bonus-field input:focus,
+.bonus-field select:focus {
+    border-color: var(--bonus-accent);
+    box-shadow: 0 0 0 3px rgba(var(--bonus-accent-rgb), .11);
+}
+
+.bonus-category-rule {
+    margin-top: 12px;
+    color: #95866b;
+    font-size: 10px;
+    line-height: 1.6;
+}
+
+.bonus-category-result {
+    display: flex;
+    justify-content: space-between;
+    gap: 8px;
+    margin-top: 12px;
+    padding-top: 10px;
+    border-top: 1px dashed #e7decb;
+    color: var(--bonus-accent-dark);
+    font-size: 11px;
+    font-weight: 800;
+}
+
+.bonus-category-error {
+    min-height: 0;
+    margin-top: 5px;
+    color: #c05245;
+    font-size: 11px;
+}
+
+.bonus-total-panel,
+.bonus-message-panel {
+    margin-top: 18px;
+    padding: 19px;
+    border: 1px solid #e9e1d1;
+    border-radius: 12px;
+    background: #fffdf8;
+}
+
+.bonus-total-heading {
+    margin-bottom: 15px;
+}
+
+.bonus-total-heading h4,
+.bonus-message-heading h4 {
+    margin: 0;
+    color: #51452f;
+    font-size: 13px;
+    font-weight: 800;
+}
+
+.bonus-total-heading h4 i,
+.bonus-message-heading h4 i {
+    margin-right: 6px;
+    color: var(--bonus-accent);
+}
+
+.bonus-total-heading > span {
+    color: var(--bonus-accent-dark);
+    font-size: 9px;
+    font-weight: 800;
+    letter-spacing: .7px;
+}
+
+.bonus-total-grid {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 10px;
+}
+
+.bonus-total-item {
+    min-width: 0;
+    padding: 13px 10px;
+    border: 1px solid #eee7d9;
+    border-radius: 8px;
+    background: #faf8f2;
+}
+
+.bonus-total-item span {
+    display: block;
+    margin-bottom: 7px;
+    color: #8b8170;
+    font-size: 10px;
+}
+
+.bonus-total-item strong {
+    display: block;
+    color: #51452f;
+    font-size: 16px;
+    overflow-wrap: anywhere;
+}
+
+.bonus-total-item.highlight {
+    border-color: var(--bonus-accent-light);
+    background: var(--bonus-accent-soft);
+}
+
+.bonus-total-item.highlight strong {
+    color: var(--bonus-accent-dark);
+}
+
+.bonus-message-heading {
+    margin-bottom: 13px;
+}
+
+.bonus-message-heading button {
+    min-height: 37px;
+    padding: 0 13px;
+    border: 0;
+    border-radius: 7px;
+    background: var(--bonus-accent);
+    color: white;
+    font-size: 10px;
+    font-weight: 800;
+    cursor: pointer;
+}
+
+.bonus-message-heading button:disabled {
+    opacity: .45;
+    cursor: not-allowed;
+}
+
+.bonus-message-panel textarea {
+    width: 100%;
+    min-height: 125px;
+    padding: 13px;
+    resize: vertical;
+    border: 1px solid #e7decb;
+    border-radius: 8px;
+    outline: none;
+    background: #fff;
+    color: #51452f;
+    font-family: inherit;
+    font-size: 13px;
+    line-height: 1.9;
+}
+
+#bonusMessageStatus {
+    margin-top: 8px;
+    color: #38865a;
+    font-size: 11px;
+}
+
+@media (max-width: 700px) {
+    .bonus-category-list {
+        grid-template-columns: 1fr;
+    }
+
+    .bonus-total-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .bonus-calculator-heading h3 {
+        font-size: 17px;
+    }
+}
+
+@media (max-width: 420px) {
+    .bonus-category-card {
+        padding: 13px;
+    }
+
+    .bonus-category-fields {
+        grid-template-columns: 1fr;
+    }
+
+    .bonus-message-heading {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .bonus-total-item strong {
+        font-size: 14px;
+    }
+}
+
+
+/* =========================================
+   FULL BRAND PAGE THEME OVERRIDES
+   Changes page background + all typography
+========================================= */
+#bonus-summary {
+    --bonus-page: #FFF1EF;
+    --bonus-surface: #FFFFFF;
+    --bonus-surface-alt: #FDE4E1;
+    --bonus-text: #641A16;
+    --bonus-muted: #98615D;
+    --bonus-border: #F0C5C0;
+    --bonus-input: #FFFAF9;
+    background: var(--bonus-page) !important;
+    color: var(--bonus-text) !important;
+    border-radius: 16px;
+    transition: background-color .25s ease, color .25s ease;
+}
+#bonus-summary .bonus-header h2,
+#bonus-summary .bonus-brand-heading h3,
+#bonus-summary .bonus-workspace h3,
+#bonus-summary .bonus-calculator-heading h3,
+#bonus-summary .bonus-category-check,
+#bonus-summary .bonus-total-heading h4,
+#bonus-summary .bonus-message-heading h4,
+#bonus-summary .bonus-total-item strong { color: var(--bonus-text) !important; }
+#bonus-summary .bonus-header p,
+#bonus-summary .bonus-brand-heading span,
+#bonus-summary .bonus-workspace p,
+#bonus-summary .bonus-calculator-heading p,
+#bonus-summary .bonus-message-heading p,
+#bonus-summary .bonus-field label,
+#bonus-summary .bonus-category-rule,
+#bonus-summary .bonus-total-item span { color: var(--bonus-muted) !important; }
+#bonus-summary .bonus-brand-container,
+#bonus-summary .bonus-workspace,
+#bonus-summary .bonus-category-card,
+#bonus-summary .bonus-total-panel,
+#bonus-summary .bonus-message-panel {
+    background: var(--bonus-surface) !important;
+    border-color: var(--bonus-border) !important;
+    color: var(--bonus-text) !important;
+}
+#bonus-summary .bonus-category-card.selected,
+#bonus-summary .bonus-total-item.highlight,
+#bonus-summary .bonus-empty-icon,
+#bonus-summary .bonus-category-tag {
+    background: var(--bonus-surface-alt) !important;
+}
+#bonus-summary .bonus-total-item {
+    background: var(--bonus-page) !important;
+    border-color: var(--bonus-border) !important;
+}
+#bonus-summary .bonus-brand-btn {
+    background: var(--bonus-page) !important;
+    color: var(--bonus-text) !important;
+    border-color: var(--bonus-border) !important;
+}
+#bonus-summary .bonus-brand-btn:hover {
+    background: var(--bonus-surface-alt) !important;
+    color: var(--bonus-accent-dark) !important;
+}
+#bonus-summary .bonus-brand-btn.active {
+    background: linear-gradient(135deg, var(--bonus-accent), var(--bonus-accent-light)) !important;
+    color: #fff !important;
+    border-color: var(--bonus-accent) !important;
+}
+#bonus-summary .bonus-field input,
+#bonus-summary .bonus-field select,
+#bonus-summary .bonus-message-panel textarea {
+    background: var(--bonus-input) !important;
+    color: var(--bonus-text) !important;
+    border-color: var(--bonus-border) !important;
+}
+#bonus-summary .bonus-field input::placeholder,
+#bonus-summary .bonus-message-panel textarea::placeholder { color: var(--bonus-muted) !important; }
+#bonus-summary .bonus-category-result,
+#bonus-summary .bonus-total-item.highlight strong,
+#bonus-summary .bonus-total-heading > span,
+#bonus-summary .bonus-category-tag { color: var(--bonus-accent-dark) !important; }
+#bonus-summary .bonus-status {
+    background: var(--bonus-surface) !important;
+    color: var(--bonus-accent-dark) !important;
+    border-color: var(--bonus-border) !important;
+}
+#bonus-summary .bonus-category-result { border-top-color: var(--bonus-border) !important; }
+
+
+/* ==========================================================
+   DEFINITIVE FULL-PAGE BRAND THEME
+   Scoped to #bonus-summary only. Overrides every legacy fixed color.
+========================================================== */
+#bonus-summary {
+    box-sizing: border-box !important;
+    width: 100%;
+    min-height: 100%;
+    background: var(--bonus-page, #FFF1EF) !important;
+    color: var(--bonus-text, #641A16) !important;
+    border-radius: 16px;
+    transition: background-color .2s ease, color .2s ease;
+}
+#bonus-summary *,
+#bonus-summary *::before,
+#bonus-summary *::after {
+    box-sizing: border-box;
+}
+/* The page's text color changes as a base, including nested spans and icons. */
+#bonus,
+#bonus-summary :is(h1,h2,h3,h4,h5,h6,p,span,label,strong,b,small,em,i,li,div) {
+    color: var(--bonus-text, #641A16);
+}
+#bonus-summary :is(.bonus-header p,.bonus-brand-heading span,.bonus-workspace p,
+    .bonus-calculator-heading p,.bonus-message-heading p,.bonus-field label,
+    .bonus-category-rule,.bonus-total-item span,.bonus-eyebrow,
+    .bonus-total-heading > span) {
+    color: var(--bonus-muted, #98615D) !important;
+}
+/* Main panels and cards */
+#bonus-summary :is(.bonus-brand-container,.bonus-workspace,.bonus-category-card,
+    .bonus-total-panel,.bonus-message-panel) {
+    background: var(--bonus-surface, #fff) !important;
+    color: var(--bonus-text, #641A16) !important;
+    border-color: var(--bonus-border, #F0C5C0) !important;
+    box-shadow: 0 4px 18px rgba(var(--bonus-accent-rgb, 217,45,32), .07);
+}
+#bonus-summary :is(.bonus-category-card.selected,.bonus-total-item.highlight,
+    .bonus-empty-icon,.bonus-category-tag,.bonus-coming-soon) {
+    background: var(--bonus-surface-alt, #FDE4E1) !important;
+    border-color: var(--bonus-border, #F0C5C0) !important;
+}
+#bonus-summary .bonus-total-item {
+    background: var(--bonus-page, #FFF1EF) !important;
+    border-color: var(--bonus-border, #F0C5C0) !important;
+}
+/* Brand picker */
+#bonus-summary .bonus-brand-btn {
+    background: var(--bonus-surface-alt, #FDE4E1) !important;
+    color: var(--bonus-text, #641A16) !important;
+    border-color: var(--bonus-border, #F0C5C0) !important;
+}
+#bonus-summary .bonus-brand-btn:hover {
+    background: var(--bonus-accent-soft, #FCE9E7) !important;
+    color: var(--bonus-accent-dark, #A91F16) !important;
+    border-color: var(--bonus-accent, #D92D20) !important;
+}
+#bonus-summary .bonus-brand-btn.active {
+    background: linear-gradient(135deg,var(--bonus-accent),var(--bonus-accent-light)) !important;
+    color: #fff !important;
+    border-color: var(--bonus-accent) !important;
+}
+/* Accent elements */
+#bonus-summary :is(.bonus-empty-icon,.bonus-calculator-icon) {
+    background: var(--bonus-accent-soft, #FCE9E7) !important;
+    color: var(--bonus-accent-dark, #A91F16) !important;
+}
+#bonus-summary :is(.bonus-eyebrow,.bonus-category-result,.bonus-category-tag,
+    .bonus-total-heading h4 i,.bonus-message-heading h4 i,
+    .bonus-total-item.highlight strong) {
+    color: var(--bonus-accent-dark, #A91F16) !important;
+}
+#bonus-summary .bonus-category-check input:checked + .bonus-custom-check {
+    background: var(--bonus-accent) !important;
+    border-color: var(--bonus-accent) !important;
+}
+#bonus-summary .bonus-custom-check { border-color: var(--bonus-accent-light) !important; }
+#bonus-summary .bonus-category-result { border-top-color: var(--bonus-border) !important; }
+/* Inputs, dropdowns and message area */
+#bonus-summary :is(.bonus-field input,.bonus-field select,.bonus-message-panel textarea) {
+    background: var(--bonus-input, #FFFAF9) !important;
+    color: var(--bonus-text, #641A16) !important;
+    border-color: var(--bonus-border, #F0C5C0) !important;
+    caret-color: var(--bonus-accent) !important;
+}
+#bonus-summary :is(.bonus-field input,.bonus-field select,.bonus-message-panel textarea):focus {
+    border-color: var(--bonus-accent) !important;
+    box-shadow: 0 0 0 3px rgba(var(--bonus-accent-rgb), .14) !important;
+}
+#bonus-summary :is(input,select,textarea)::placeholder { color: var(--bonus-muted) !important; opacity: .85; }
+#bonus-summary .bonus-message-heading button {
+    background: var(--bonus-accent) !important;
+    color: #fff !important;
+}
+#bonus-summary .bonus-status {
+    background: var(--bonus-surface) !important;
+    color: var(--bonus-accent-dark) !important;
+    border-color: var(--bonus-border) !important;
+}
+#bonus-summary .bonus-coming-soon {
+    color: var(--bonus-accent-dark) !important;
+}
+#bonus-summary .bonus-category-error { color: #C05245 !important; }
+#bonus-summary #bonusMessageStatus { color: var(--bonus-accent-dark) !important; }
+
+
+/* Brand theme typography: all Bonus page text remains pure white. */
+#bonus-summary.bonus-brand-themed,
+#bonus-summary.bonus-brand-themed :is(h1,h2,h3,h4,h5,h6,p,span,label,strong,b,small,em,i,li,div,a,button,output),
+#bonus-summary.bonus-brand-themed :is(input,select,textarea) { color: #FFFFFF !important; }
+#bonus-summary.bonus-brand-themed :is(input,select,textarea)::placeholder { color: rgba(255,255,255,.68) !important; }
+
+
+/* Larger category names */
+#bonus-summary .bonus-category-check strong {
+    font-size: 19px !important;
+    line-height: 1.35 !important;
+    font-weight: 900 !important;
+    letter-spacing: .2px !important;
+}
+
+@media (max-width: 600px) {
+    #bonus-summary .bonus-category-check strong {
+        font-size: 17px !important;
+    }
+}
+
+
+/* ==========================================================
+   BONUS COPY MESSAGE FEEDBACK
+   Scoped to #bonus-summary; does not affect other brand pages.
+========================================================== */
+#bonus-summary .bonus-message-heading h4 {
+    font-weight: 900 !important;
+    letter-spacing: .45px;
+}
+
+#bonus-summary .bonus-message-heading button#bonusCopyMessage {
+    display: inline-flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    gap: 9px !important;
+    min-height: 42px;
+    padding: 10px 17px !important;
+    border: 1px solid transparent !important;
+    border-radius: 9px !important;
+    font-weight: 900 !important;
+    font-size: 12px !important;
+    line-height: 1 !important;
+    letter-spacing: .55px !important;
+    white-space: nowrap;
+    text-align: center;
+    cursor: pointer;
+    transition: background-color .18s ease, border-color .18s ease, transform .18s ease;
+}
+
+#bonus-summary .bonus-message-heading button#bonusCopyMessage i {
+    display: inline-flex !important;
+    align-items: center;
+    justify-content: center;
+    flex: 0 0 auto;
+    margin: 0 !important;
+    font-size: 14px !important;
+    line-height: 1 !important;
+}
+
+#bonus-summary .bonus-message-heading button#bonusCopyMessage span {
+    display: inline-block;
+    line-height: 1 !important;
+    font-weight: 900 !important;
+}
+
+#bonus-summary .bonus-message-heading button#bonusCopyMessage:disabled {
+    opacity: .55;
+    cursor: not-allowed;
+}
+
+#bonus-summary .bonus-message-heading button#bonusCopyMessage.copy-success {
+    background: #168447 !important;
+    border-color: #168447 !important;
+    color: #FFFFFF !important;
+    opacity: 1 !important;
+}
+
+#bonus-summary .bonus-message-heading button#bonusCopyMessage.copy-error {
+    background: #C62828 !important;
+    border-color: #C62828 !important;
+    color: #FFFFFF !important;
+    opacity: 1 !important;
+}
+
+#bonus-summary #bonusMessageStatus {
+    display: block;
+    min-height: 22px;
+    margin-top: 10px;
+    padding: 2px 0;
+    font-size: 13px !important;
+    font-weight: 700 !important;
+    line-height: 1.65 !important;
+    overflow-wrap: anywhere;
+}
+
+#bonus-summary #bonusMessageStatus.copy-status-success {
+    color: #20A45A !important;
+}
+
+#bonus-summary #bonusMessageStatus.copy-status-error {
+    color: #F05252 !important;
+}
+
+@media (max-width: 520px) {
+    #bonus-summary .bonus-message-heading {
+        align-items: flex-start;
+        flex-wrap: wrap;
+    }
+
+    #bonus-summary .bonus-message-heading button#bonusCopyMessage {
+        min-width: 132px;
+    }
+}
+
+/* ==========================================
+   DEPOSIT AMOUNT ERROR - RED & LARGE FONT
+========================================== */
+
+#bonus-summary.bonus-brand-themed .bonus-category-error,
+#bonus-summary.bonus-brand-themed .bonus-category-error *,
+#bonus-summary .bonus-category-card .bonus-category-error,
+#bonus-summary .bonus-category-card .bonus-category-error * {
+    color: #FFFFFF !important;
+    background: #E00000 !important;
+    font-size: 18px !important;
+    font-weight: 900 !important;
+    line-height: 1.5 !important;
+    opacity: 1 !important;
+    visibility: visible !important;
+}
